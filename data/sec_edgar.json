@@ -132,16 +132,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1174610"
   },
   {
-    "name": "SPX Technologies",
-    "symbol": "SPXCx",
-    "cik": 88205,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
-  },
-  {
     "name": "Prosperity Bancshares",
     "symbol": "PBx",
     "cik": 1068851,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
+  },
+  {
+    "name": "SPX Technologies",
+    "symbol": "SPXCx",
+    "cik": 88205,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
   },
   {
     "name": "Capricor Therapeutics",
@@ -490,12 +490,6 @@
     "symbol": "SOUNx",
     "cik": 1840856,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1840856"
-  },
-  {
-    "name": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred",
-    "symbol": "CHADx",
-    "cik": 1805526,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1805526"
   },
   {
     "name": "Lucid",
@@ -1378,12 +1372,6 @@
     "symbol": "HRx",
     "cik": 1360604,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1360604"
-  },
-  {
-    "name": "RLI",
-    "symbol": "RLIx",
-    "cik": 84246,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=84246"
   },
   {
     "name": "Cleveland-Cliffs",
@@ -2704,12 +2692,6 @@
     "symbol": "DOCNx",
     "cik": 1582961,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1582961"
-  },
-  {
-    "name": "AGNC Investment",
-    "symbol": "AGNCx",
-    "cik": 1423689,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1423689"
   },
   {
     "name": "Medpace",
@@ -5920,12 +5902,6 @@
     "symbol": "YLDEx",
     "cik": 1645194,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1645194"
-  },
-  {
-    "name": "Fidelity AAA CLO",
-    "symbol": "FAAAx",
-    "cik": 1562565,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1562565"
   },
   {
     "name": "Direxion Semiconductor Bull 3X",
