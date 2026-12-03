@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-11-30T09:49:16+00:00",
-  "universeCount": 50290,
-  "count": 1139,
+  "fetchedAt": "2026-12-03T06:18:01+00:00",
+  "universeCount": 50504,
+  "count": 1141,
   "tickers": [
     {
       "security_type": "Equity",
@@ -337,6 +337,18 @@
       "sector": "Industrials",
       "industry": "Agricultural Machinery",
       "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "AGNC",
+      "cik": 1423689,
+      "name": "AGNC Investment Corp.",
+      "name_short": "AGNC Investment",
+      "sector": "Financial Services",
+      "industry": "Mortgage REITs",
+      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -9750,6 +9762,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "RLI",
+      "cik": 84246,
+      "name": "Rli Corp",
+      "name_short": "RLI",
+      "sector": "Financial Services",
+      "industry": "Property and Casualty Insurance",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "RMBS",
       "cik": 917273,
       "name": "Rambus Inc",
@@ -10393,18 +10417,6 @@
       "sector": "Consumer Staples",
       "industry": "Packaged Foods",
       "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "SKHY",
-      "cik": 2120882,
-      "name": "SK hynix Inc.",
-      "name_short": "SK hynix",
-      "sector": "Technology",
-      "industry": "Semiconductor Manufacturing",
-      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -11101,18 +11113,6 @@
       "sector": "Financial Services",
       "industry": "Regional Banks",
       "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "TFSL",
-      "cik": 1381668,
-      "name": "TFS Financial CORP",
-      "name_short": "TFS Financial",
-      "sector": "Financial Services",
-      "industry": "Thrifts and Savings Banks",
-      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -11816,8 +11816,8 @@
       "security_type": "Equity",
       "ticker": "USB",
       "cik": 36104,
-      "name": "Us Bancorp \\De\\",
-      "name_short": "Us Bancorp \\De\\",
+      "name": "Us Bancorp De",
+      "name_short": "U.S. Bancorp",
       "sector": "Financial Services",
       "industry": "Money Center Banks",
       "exchange": "NYSE",
@@ -12954,6 +12954,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "BITX",
+      "cik": 1884021,
+      "name": "Volatility Shares Trust",
+      "name_short": "Volatility Shares Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000080610",
+      "contractid": "C000243124"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "COPX",
       "cik": 1432353,
       "name": "Global X Funds",
@@ -13038,6 +13050,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "FAAA",
+      "cik": 1562565,
+      "name": "Fidelity Merrimack Street Trust",
+      "name_short": "Fidelity Merrimack Street Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000099377",
+      "contractid": "C000269153"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "FEZ",
       "cik": 1168164,
       "name": "SPDR INDEX SHARES FUNDS",
@@ -13047,18 +13071,6 @@
       "exchange": null,
       "seriesid": "S000006392",
       "contractid": "C000017550"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "FLBL",
-      "cik": 1655589,
-      "name": "Franklin Templeton ETF Trust",
-      "name_short": "Franklin Templeton ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000061948",
-      "contractid": "C000200691"
     },
     {
       "security_type": "ETF",
@@ -13647,6 +13659,18 @@
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
+    },
+    {
+      "security_type": "Fund",
+      "ticker": "RAM",
+      "cik": 1771146,
+      "name": "ETF Opportunities Trust",
+      "name_short": "ETF Opportunities Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000105961",
+      "contractid": "C000276776"
     },
     {
       "security_type": "Fund",

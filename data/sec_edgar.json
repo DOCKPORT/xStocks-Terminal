@@ -60,6 +60,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1635327"
   },
   {
+    "name": "Roundhill T-REX 2X Long DRAM Daily Target ETF",
+    "symbol": "RAMx",
+    "cik": 1771146,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1771146"
+  },
+  {
     "name": "Infleqtion",
     "symbol": "INFQx",
     "cik": 2007825,
@@ -1038,22 +1044,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1032033"
   },
   {
-    "name": "Gentex",
-    "symbol": "GNTXx",
-    "cik": 355811,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
-  },
-  {
     "name": "Louisiana-Pacific",
     "symbol": "LPXx",
     "cik": 60519,
     "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
   },
   {
-    "name": "TFS Financial",
-    "symbol": "TFSLx",
-    "cik": 1381668,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1381668"
+    "name": "Gentex",
+    "symbol": "GNTXx",
+    "cik": 355811,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
   },
   {
     "name": "White Mountains Insurance",
@@ -1372,6 +1372,12 @@
     "symbol": "HRx",
     "cik": 1360604,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1360604"
+  },
+  {
+    "name": "RLI",
+    "symbol": "RLIx",
+    "cik": 84246,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=84246"
   },
   {
     "name": "Cleveland-Cliffs",
@@ -2316,16 +2322,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1037540"
   },
   {
-    "name": "Freedom",
-    "symbol": "FRHCx",
-    "cik": 924805,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=924805"
-  },
-  {
     "name": "Dycom Industries",
     "symbol": "DYx",
     "cik": 67215,
     "url": "https://www.sec.gov/edgar/browse/?CIK=67215"
+  },
+  {
+    "name": "Freedom",
+    "symbol": "FRHCx",
+    "cik": 924805,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=924805"
   },
   {
     "name": "Advanced Drainage Systems",
@@ -2400,16 +2406,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1286681"
   },
   {
-    "name": "Kratos Defense & Security Solutions",
-    "symbol": "KTOSx",
-    "cik": 1069258,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
-  },
-  {
     "name": "Hormel Foods",
     "symbol": "HRLx",
     "cik": 48465,
     "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
+  },
+  {
+    "name": "Kratos Defense & Security Solutions",
+    "symbol": "KTOSx",
+    "cik": 1069258,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
   },
   {
     "name": "Penske Automotive",
@@ -2692,6 +2698,12 @@
     "symbol": "DOCNx",
     "cik": 1582961,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1582961"
+  },
+  {
+    "name": "AGNC Investment",
+    "symbol": "AGNCx",
+    "cik": 1423689,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1423689"
   },
   {
     "name": "Medpace",
@@ -3028,12 +3040,6 @@
     "symbol": "JMKEx",
     "cik": 2127043,
     "url": "https://www.sec.gov/edgar/browse/?CIK=2127043"
-  },
-  {
-    "name": "SK hynix",
-    "symbol": "SKHYx",
-    "cik": 2120882,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=2120882"
   },
   {
     "name": "Baker Hughes",
@@ -5832,6 +5838,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=930667"
   },
   {
+    "name": "Volatility Shares 2x Bitcoin Strategy",
+    "symbol": "BITXx",
+    "cik": 1884021,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1884021"
+  },
+  {
     "name": "Vanguard S&P 500",
     "symbol": "VOOx",
     "cik": 36405,
@@ -5886,12 +5898,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
   },
   {
-    "name": "Franklin Senior Loan",
-    "symbol": "FLBLx",
-    "cik": 1655589,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
-  },
-  {
     "name": "Franklin Intelligent Machines",
     "symbol": "IQMx",
     "cik": 1655589,
@@ -5902,6 +5908,12 @@
     "symbol": "YLDEx",
     "cik": 1645194,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1645194"
+  },
+  {
+    "name": "Fidelity AAA CLO",
+    "symbol": "FAAAx",
+    "cik": 1562565,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1562565"
   },
   {
     "name": "Direxion Semiconductor Bull 3X",
