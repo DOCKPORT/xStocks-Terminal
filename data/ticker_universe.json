@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-03T06:18:01+00:00",
-  "universeCount": 50504,
-  "count": 1141,
+  "fetchedAt": "2026-12-04T19:50:57+00:00",
+  "universeCount": 50505,
+  "count": 1143,
   "tickers": [
     {
       "security_type": "Equity",
@@ -2100,18 +2100,6 @@
       "name_short": "Cerebras Systems",
       "sector": "Technology",
       "industry": "Server and Storage Hardware",
-      "exchange": "NASDAQ",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "CBSH",
-      "cik": 22356,
-      "name": "Commerce Bancshares Inc /Mo/",
-      "name_short": "Commerce Bancshares",
-      "sector": "Financial Services",
-      "industry": "Regional Banks",
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
@@ -10422,6 +10410,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "SKHY",
+      "cik": 2120882,
+      "name": "SK hynix Inc.",
+      "name_short": "SK hynix",
+      "sector": "Technology",
+      "industry": "Semiconductor Manufacturing",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "SLB",
       "cik": 87347,
       "name": "Slb Limited/Nv",
@@ -11816,8 +11816,8 @@
       "security_type": "Equity",
       "ticker": "USB",
       "cik": 36104,
-      "name": "Us Bancorp De",
-      "name_short": "U.S. Bancorp",
+      "name": "Us Bancorp \\De\\",
+      "name_short": "Us Bancorp \\De\\",
       "sector": "Financial Services",
       "industry": "Money Center Banks",
       "exchange": "NYSE",
@@ -12966,6 +12966,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "CHAD",
+      "cik": 1805526,
+      "name": "DeFi Development Corp.",
+      "name_short": "DeFi Development",
+      "sector": null,
+      "industry": null,
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "ETF",
       "ticker": "COPX",
       "cik": 1432353,
       "name": "Global X Funds",
@@ -13071,6 +13083,18 @@
       "exchange": null,
       "seriesid": "S000006392",
       "contractid": "C000017550"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "FLBL",
+      "cik": 1655589,
+      "name": "Franklin Templeton ETF Trust",
+      "name_short": "Franklin Templeton ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000061948",
+      "contractid": "C000200691"
     },
     {
       "security_type": "ETF",

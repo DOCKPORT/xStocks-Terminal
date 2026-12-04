@@ -498,6 +498,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1840856"
   },
   {
+    "name": "DeFi Development Corp. Variable Rate Series C Perpetual Preferred",
+    "symbol": "CHADx",
+    "cik": 1805526,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1805526"
+  },
+  {
     "name": "Lucid",
     "symbol": "LCIDx",
     "cik": 1811210,
@@ -1758,12 +1764,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1571283"
   },
   {
-    "name": "Commerce Bancshares",
-    "symbol": "CBSHx",
-    "cik": 22356,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=22356"
-  },
-  {
     "name": "Lincoln National",
     "symbol": "LNCx",
     "cik": 59558,
@@ -2322,16 +2322,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1037540"
   },
   {
-    "name": "Dycom Industries",
-    "symbol": "DYx",
-    "cik": 67215,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=67215"
-  },
-  {
     "name": "Freedom",
     "symbol": "FRHCx",
     "cik": 924805,
     "url": "https://www.sec.gov/edgar/browse/?CIK=924805"
+  },
+  {
+    "name": "Dycom Industries",
+    "symbol": "DYx",
+    "cik": 67215,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=67215"
   },
   {
     "name": "Advanced Drainage Systems",
@@ -2406,16 +2406,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1286681"
   },
   {
-    "name": "Hormel Foods",
-    "symbol": "HRLx",
-    "cik": 48465,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
-  },
-  {
     "name": "Kratos Defense & Security Solutions",
     "symbol": "KTOSx",
     "cik": 1069258,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
+  },
+  {
+    "name": "Hormel Foods",
+    "symbol": "HRLx",
+    "cik": 48465,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
   },
   {
     "name": "Penske Automotive",
@@ -3040,6 +3040,12 @@
     "symbol": "JMKEx",
     "cik": 2127043,
     "url": "https://www.sec.gov/edgar/browse/?CIK=2127043"
+  },
+  {
+    "name": "SK hynix",
+    "symbol": "SKHYx",
+    "cik": 2120882,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=2120882"
   },
   {
     "name": "Baker Hughes",
@@ -5894,6 +5900,12 @@
   {
     "name": "Franklin Small Cap Enhanced",
     "symbol": "FSMLx",
+    "cik": 1655589,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
+  },
+  {
+    "name": "Franklin Senior Loan",
+    "symbol": "FLBLx",
     "cik": 1655589,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
   },
