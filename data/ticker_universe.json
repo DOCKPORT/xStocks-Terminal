@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-04T19:50:57+00:00",
+  "fetchedAt": "2026-12-07T00:48:37+00:00",
   "universeCount": 50505,
-  "count": 1143,
+  "count": 1142,
   "tickers": [
     {
       "security_type": "Equity",
@@ -7513,18 +7513,6 @@
       "sector": "Financial Services",
       "industry": "Financial Data and Analytics",
       "exchange": "NASDAQ",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "MOS",
-      "cik": 1285785,
-      "name": "Mosaic Co",
-      "name_short": "Mosaic",
-      "sector": "Basic Materials",
-      "industry": "Fertilizers",
-      "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
     },
