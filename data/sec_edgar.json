@@ -1,5 +1,113 @@
 [
   {
+    "name": "Brown-Forman",
+    "symbol": "BF.Bx",
+    "cik": 14693,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=14693"
+  },
+  {
+    "name": "PulteGroup",
+    "symbol": "PHMx",
+    "cik": 822416,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=822416"
+  },
+  {
+    "name": "Oscar Health",
+    "symbol": "OSCRx",
+    "cik": 1568651,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1568651"
+  },
+  {
+    "name": "Direxion Daily TSLA Bull 2X Shares",
+    "symbol": "TSLLx",
+    "cik": 1424958,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1424958"
+  },
+  {
+    "name": "Tower Semiconductor",
+    "symbol": "TSEMx",
+    "cik": 928876,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=928876"
+  },
+  {
+    "name": "Nextpower",
+    "symbol": "NXTx",
+    "cik": 1852131,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1852131"
+  },
+  {
+    "name": "Hyperliquid Strategies",
+    "symbol": "PURRx",
+    "cik": 2078856,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=2078856"
+  },
+  {
+    "name": "Millrose Properties",
+    "symbol": "MRPx",
+    "cik": 2017206,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=2017206"
+  },
+  {
+    "name": "Klaviyo",
+    "symbol": "KVYOx",
+    "cik": 1835830,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1835830"
+  },
+  {
+    "name": "Silicon Motion Technology",
+    "symbol": "SIMOx",
+    "cik": 1329394,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1329394"
+  },
+  {
+    "name": "nVent Electric",
+    "symbol": "NVTx",
+    "cik": 1720635,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1720635"
+  },
+  {
+    "name": "iShares MSCI Japan ETF",
+    "symbol": "EWJx",
+    "cik": 930667,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=930667"
+  },
+  {
+    "name": "Direxion Daily 20 Year Treasury Bull 3X ETF",
+    "symbol": "TMFx",
+    "cik": 1424958,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1424958"
+  },
+  {
+    "name": "Shopify",
+    "symbol": "SHOPx",
+    "cik": 1594805,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1594805"
+  },
+  {
+    "name": "JD.com",
+    "symbol": "JDx",
+    "cik": 1549802,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1549802"
+  },
+  {
+    "name": "Intuitive Machines",
+    "symbol": "LUNRx",
+    "cik": 1844452,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1844452"
+  },
+  {
+    "name": "Cava",
+    "symbol": "CAVAx",
+    "cik": 1639438,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1639438"
+  },
+  {
+    "name": "Baosheng Media",
+    "symbol": "BAOSx",
+    "cik": 1811216,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1811216"
+  },
+  {
     "name": "POET Technologies",
     "symbol": "POETx",
     "cik": 1437424,
@@ -138,16 +246,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1174610"
   },
   {
-    "name": "Prosperity Bancshares",
-    "symbol": "PBx",
-    "cik": 1068851,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
-  },
-  {
     "name": "SPX Technologies",
     "symbol": "SPXCx",
     "cik": 88205,
     "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
+  },
+  {
+    "name": "Prosperity Bancshares",
+    "symbol": "PBx",
+    "cik": 1068851,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
   },
   {
     "name": "Capricor Therapeutics",
@@ -810,16 +918,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1570585"
   },
   {
-    "name": "Kyndryl",
-    "symbol": "KDx",
-    "cik": 1867072,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1867072"
-  },
-  {
     "name": "Loar",
     "symbol": "LOARx",
     "cik": 2000178,
     "url": "https://www.sec.gov/edgar/browse/?CIK=2000178"
+  },
+  {
+    "name": "Kyndryl",
+    "symbol": "KDx",
+    "cik": 1867072,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1867072"
   },
   {
     "name": "Shift4 Payments",
@@ -1060,6 +1168,12 @@
     "symbol": "LPXx",
     "cik": 60519,
     "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
+  },
+  {
+    "name": "TFS Financial",
+    "symbol": "TFSLx",
+    "cik": 1381668,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1381668"
   },
   {
     "name": "White Mountains Insurance",
@@ -1764,10 +1878,22 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1571283"
   },
   {
+    "name": "Commerce Bancshares",
+    "symbol": "CBSHx",
+    "cik": 22356,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=22356"
+  },
+  {
     "name": "Lincoln National",
     "symbol": "LNCx",
     "cik": 59558,
     "url": "https://www.sec.gov/edgar/browse/?CIK=59558"
+  },
+  {
+    "name": "The Mosaic",
+    "symbol": "MOSx",
+    "cik": 1285785,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1285785"
   },
   {
     "name": "Primo Brands",
@@ -2400,16 +2526,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1286681"
   },
   {
-    "name": "Kratos Defense & Security Solutions",
-    "symbol": "KTOSx",
-    "cik": 1069258,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
-  },
-  {
     "name": "Hormel Foods",
     "symbol": "HRLx",
     "cik": 48465,
     "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
+  },
+  {
+    "name": "Kratos Defense & Security Solutions",
+    "symbol": "KTOSx",
+    "cik": 1069258,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
   },
   {
     "name": "Penske Automotive",

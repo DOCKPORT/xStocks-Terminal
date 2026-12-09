@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-07T09:48:38+00:00",
+  "fetchedAt": "2026-12-09T20:04:50+00:00",
   "universeCount": 50505,
-  "count": 1142,
+  "count": 1163,
   "tickers": [
     {
       "security_type": "Equity",
@@ -1338,6 +1338,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "BAOS",
+      "cik": 1811216,
+      "name": "Baosheng Media Group Holdings Ltd",
+      "name_short": "Baosheng Media Group Holdings",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "BAX",
       "cik": 10456,
       "name": "Baxter International Inc",
@@ -1476,6 +1488,18 @@
       "name_short": "Bright Horizons Family Solutions",
       "sector": "Consumer Discretionary",
       "industry": "Education Services",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "BF-B",
+      "cik": 14693,
+      "name": "Brown Forman Corp",
+      "name_short": "Brown-Forman",
+      "sector": "Consumer Staples",
+      "industry": "Spirits and Wine",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -2070,6 +2094,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "CAVA",
+      "cik": 1639438,
+      "name": "Cava Group, Inc.",
+      "name_short": "Cava",
+      "sector": "Consumer Discretionary",
+      "industry": "Quick-Service Restaurants",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "CB",
       "cik": 896159,
       "name": "Chubb Ltd",
@@ -2100,6 +2136,18 @@
       "name_short": "Cerebras Systems",
       "sector": "Technology",
       "industry": "Server and Storage Hardware",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "CBSH",
+      "cik": 22356,
+      "name": "Commerce Bancshares Inc /Mo/",
+      "name_short": "Commerce Bancshares",
+      "sector": "Financial Services",
+      "industry": "Regional Banks",
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
@@ -6282,6 +6330,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "JD",
+      "cik": 1549802,
+      "name": "JD.com, Inc.",
+      "name_short": "JD.com",
+      "sector": "Consumer Discretionary",
+      "industry": "Online Retail",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "JEF",
       "cik": 96223,
       "name": "Jefferies Financial Group Inc.",
@@ -6601,6 +6661,18 @@
       "sector": "Industrials",
       "industry": "Defense",
       "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "KVYO",
+      "cik": 1835830,
+      "name": "Klaviyo, Inc.",
+      "name_short": "Klaviyo",
+      "sector": "Technology",
+      "industry": "Marketing Software",
+      "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
     },
@@ -6996,6 +7068,18 @@
       "name_short": "Lululemon Athletica",
       "sector": "Consumer Discretionary",
       "industry": "Apparel",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "LUNR",
+      "cik": 1844452,
+      "name": "Intuitive Machines, Inc.",
+      "name_short": "Intuitive Machines",
+      "sector": "Industrials",
+      "industry": "Space",
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
@@ -7518,6 +7602,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "MOS",
+      "cik": 1285785,
+      "name": "Mosaic Co",
+      "name_short": "Mosaic",
+      "sector": "Basic Materials",
+      "industry": "Fertilizers",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "MP",
       "cik": 1801368,
       "name": "MP Materials Corp. / DE",
@@ -7597,6 +7693,18 @@
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "MRP",
+      "cik": 2017206,
+      "name": "Millrose Properties, Inc.",
+      "name_short": "Millrose Properties",
+      "sector": "Real Estate",
+      "industry": "Real Estate Development",
+      "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
     },
@@ -8274,6 +8382,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "NVT",
+      "cik": 1720635,
+      "name": "nVent Electric plc",
+      "name_short": "nVent Electric",
+      "sector": "Industrials",
+      "industry": "Electrical Equipment",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "NWG",
       "cik": 844150,
       "name": "NatWest Group plc",
@@ -8316,6 +8436,18 @@
       "name_short": "Nexstar Media",
       "sector": "Communication Services",
       "industry": "Television Broadcasting",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "NXT",
+      "cik": 1852131,
+      "name": "Nextpower Inc.",
+      "name_short": "Nextpower",
+      "sector": "Industrials",
+      "industry": "Solar Equipment",
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
@@ -8581,6 +8713,18 @@
       "sector": "Consumer Discretionary",
       "industry": "Auto Parts Retail",
       "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "OSCR",
+      "cik": 1568651,
+      "name": "Oscar Health, Inc.",
+      "name_short": "Oscar Health",
+      "sector": "Healthcare",
+      "industry": "Managed Care",
+      "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
     },
@@ -8946,6 +9090,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "PHM",
+      "cik": 822416,
+      "name": "Pultegroup Inc/Mi/",
+      "name_short": "PulteGroup",
+      "sector": "Consumer Discretionary",
+      "industry": "Homebuilders",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "PINS",
       "cik": 1506293,
       "name": "Pinterest, Inc.",
@@ -9300,6 +9456,18 @@
       "name_short": "PTC",
       "sector": "Technology",
       "industry": "Construction Software",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "PURR",
+      "cik": 2078856,
+      "name": "Hyperliquid Strategies Inc",
+      "name_short": "Hyperliquid Strategies",
+      "sector": "Financial Services",
+      "industry": "Alternative Asset Managers",
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
@@ -10326,6 +10494,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "SHOP",
+      "cik": 1594805,
+      "name": "Shopify Inc.",
+      "name_short": "Shopify",
+      "sector": "Technology",
+      "industry": "E-commerce Software",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "SHW",
       "cik": 89800,
       "name": "Sherwin Williams Co",
@@ -10333,6 +10513,18 @@
       "sector": "Basic Materials",
       "industry": "Paints and Coatings",
       "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "SIMO",
+      "cik": 1329394,
+      "name": "Silicon Motion Technology CORP",
+      "name_short": "Silicon Motion Technology",
+      "sector": "Technology",
+      "industry": "Semiconductor Design",
+      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -10356,7 +10548,7 @@
       "name_short": "SITE Centers",
       "sector": "Real Estate",
       "industry": "Retail REITs",
-      "exchange": "NYSE",
+      "exchange": "OTC",
       "seriesid": null,
       "contractid": null
     },
@@ -11106,6 +11298,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "TFSL",
+      "cik": 1381668,
+      "name": "TFS Financial CORP",
+      "name_short": "TFS Financial",
+      "sector": "Financial Services",
+      "industry": "Thrifts and Savings Banks",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "TFX",
       "cik": 96943,
       "name": "Teleflex Inc",
@@ -11400,6 +11604,18 @@
       "name_short": "Tractor Supply",
       "sector": "Consumer Staples",
       "industry": "Discount Stores",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "TSEM",
+      "cik": 928876,
+      "name": "Tower Semiconductor Ltd",
+      "name_short": "Tower Semiconductor",
+      "sector": "Technology",
+      "industry": "Semiconductor Manufacturing",
       "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
@@ -11804,8 +12020,8 @@
       "security_type": "Equity",
       "ticker": "USB",
       "cik": 36104,
-      "name": "Us Bancorp \\De\\",
-      "name_short": "Us Bancorp \\De\\",
+      "name": "Us Bancorp De",
+      "name_short": "U.S. Bancorp",
       "sector": "Financial Services",
       "industry": "Money Center Banks",
       "exchange": "NYSE",
@@ -13002,6 +13218,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "EWJ",
+      "cik": 930667,
+      "name": "iShares, Inc.",
+      "name_short": "iShares",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000004249",
+      "contractid": "C000011953"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "EWQ",
       "cik": 930667,
       "name": "iShares, Inc.",
@@ -13470,6 +13698,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "TMF",
+      "cik": 1424958,
+      "name": "Direxion Shares ETF Trust",
+      "name_short": "Direxion Shares ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000025257",
+      "contractid": "C000075253"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "TQQQ",
       "cik": 1174610,
       "name": "PROSHARES TRUST",
@@ -13479,6 +13719,18 @@
       "exchange": null,
       "seriesid": "S000024908",
       "contractid": "C000074098"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "TSLL",
+      "cik": 1424958,
+      "name": "Direxion Shares ETF Trust",
+      "name_short": "Direxion Shares ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000072483",
+      "contractid": "C000228774"
     },
     {
       "security_type": "ETF",
