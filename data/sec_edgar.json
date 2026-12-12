@@ -918,16 +918,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1570585"
   },
   {
-    "name": "Loar",
-    "symbol": "LOARx",
-    "cik": 2000178,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=2000178"
-  },
-  {
     "name": "Kyndryl",
     "symbol": "KDx",
     "cik": 1867072,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1867072"
+  },
+  {
+    "name": "Loar",
+    "symbol": "LOARx",
+    "cik": 2000178,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=2000178"
   },
   {
     "name": "Shift4 Payments",
@@ -1164,10 +1164,10 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
   },
   {
-    "name": "Louisiana-Pacific",
-    "symbol": "LPXx",
-    "cik": 60519,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
+    "name": "Gentex",
+    "symbol": "GNTXx",
+    "cik": 355811,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
   },
   {
     "name": "TFS Financial",
@@ -2526,16 +2526,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1286681"
   },
   {
-    "name": "Hormel Foods",
-    "symbol": "HRLx",
-    "cik": 48465,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
-  },
-  {
     "name": "Kratos Defense & Security Solutions",
     "symbol": "KTOSx",
     "cik": 1069258,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
+  },
+  {
+    "name": "Hormel Foods",
+    "symbol": "HRLx",
+    "cik": 48465,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
   },
   {
     "name": "Penske Automotive",
@@ -2950,12 +2950,6 @@
     "symbol": "MVLLx",
     "cik": 1689873,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1689873"
-  },
-  {
-    "name": "Micron 2x Long ETF",
-    "symbol": "MUUx",
-    "cik": 1424958,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1424958"
   },
   {
     "name": "AXT",
@@ -6328,12 +6322,6 @@
     "symbol": "VTx",
     "cik": 857489,
     "url": "https://www.sec.gov/edgar/browse/?CIK=857489"
-  },
-  {
-    "name": "Schwab International Equity",
-    "symbol": "SCHFx",
-    "cik": 1454889,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1454889"
   },
   {
     "name": "Core MSCI Emerging Markets",

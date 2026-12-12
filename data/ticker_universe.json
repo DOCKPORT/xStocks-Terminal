@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-09T20:04:50+00:00",
-  "universeCount": 50505,
-  "count": 1163,
+  "fetchedAt": "2026-12-12T04:06:17+00:00",
+  "universeCount": 50528,
+  "count": 1159,
   "tickers": [
     {
       "security_type": "Equity",
@@ -7014,18 +7014,6 @@
     },
     {
       "security_type": "Equity",
-      "ticker": "LPX",
-      "cik": 60519,
-      "name": "Louisiana-Pacific Corp",
-      "name_short": "Louisiana-Pacific",
-      "sector": "Industrials",
-      "industry": "Building Products",
-      "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
       "ticker": "LRCX",
       "cik": 707549,
       "name": "Lam Research Corp",
@@ -7777,18 +7765,6 @@
       "sector": "Technology",
       "industry": "Cloud Platforms",
       "exchange": "NASDAQ",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "MSGS",
-      "cik": 1636519,
-      "name": "MSG Knickerbockers Corp.",
-      "name_short": "MSG Knickerbockers",
-      "sector": "Consumer Discretionary",
-      "industry": "Entertainment Venues",
-      "exchange": null,
       "seriesid": null,
       "contractid": null
     },
@@ -13470,18 +13446,6 @@
     },
     {
       "security_type": "ETF",
-      "ticker": "MUU",
-      "cik": 1424958,
-      "name": "Direxion Shares ETF Trust",
-      "name_short": "Direxion Shares ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000088050",
-      "contractid": "C000254078"
-    },
-    {
-      "security_type": "ETF",
       "ticker": "MVLL",
       "cik": 1689873,
       "name": "GraniteShares ETF Trust",
@@ -13551,18 +13515,6 @@
       "exchange": null,
       "seriesid": "S000101292",
       "contractid": "C000271435"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "SCHF",
-      "cik": 1454889,
-      "name": "SCHWAB STRATEGIC TRUST",
-      "name_short": "Schwab Strategic Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000026637",
-      "contractid": "C000079984"
     },
     {
       "security_type": "ETF",
