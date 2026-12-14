@@ -2952,6 +2952,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1689873"
   },
   {
+    "name": "Micron 2x Long ETF",
+    "symbol": "MUUx",
+    "cik": 1424958,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1424958"
+  },
+  {
     "name": "AXT",
     "symbol": "AXTIx",
     "cik": 1051627,

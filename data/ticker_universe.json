@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-12T04:06:17+00:00",
-  "universeCount": 50528,
-  "count": 1159,
+  "fetchedAt": "2026-12-14T15:36:23+00:00",
+  "universeCount": 50532,
+  "count": 1160,
   "tickers": [
     {
       "security_type": "Equity",
@@ -13443,6 +13443,18 @@
       "exchange": null,
       "seriesid": "S000018474",
       "contractid": "C000051120"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "MUU",
+      "cik": 1424958,
+      "name": "Direxion Shares ETF Trust",
+      "name_short": "Direxion Shares ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000088050",
+      "contractid": "C000254078"
     },
     {
       "security_type": "ETF",
