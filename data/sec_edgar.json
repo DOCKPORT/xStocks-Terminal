@@ -1,5 +1,11 @@
 [
   {
+    "name": "Smurfit WestRock",
+    "symbol": "SWx",
+    "cik": 2005951,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=2005951"
+  },
+  {
     "name": "Brown-Forman",
     "symbol": "BF.Bx",
     "cik": 14693,
@@ -246,16 +252,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1174610"
   },
   {
-    "name": "SPX Technologies",
-    "symbol": "SPXCx",
-    "cik": 88205,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
-  },
-  {
     "name": "Prosperity Bancshares",
     "symbol": "PBx",
     "cik": 1068851,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
+  },
+  {
+    "name": "SPX Technologies",
+    "symbol": "SPXCx",
+    "cik": 88205,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
   },
   {
     "name": "Capricor Therapeutics",
@@ -840,22 +846,10 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=88121"
   },
   {
-    "name": "Graphic Packaging",
-    "symbol": "GPKx",
-    "cik": 1408075,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1408075"
-  },
-  {
     "name": "Assured Guaranty",
     "symbol": "AGOx",
     "cik": 1273813,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1273813"
-  },
-  {
-    "name": "Organon",
-    "symbol": "OGNx",
-    "cik": 1821825,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1821825"
   },
   {
     "name": "Medical Properties Trust",
@@ -918,16 +912,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1570585"
   },
   {
-    "name": "Kyndryl",
-    "symbol": "KDx",
-    "cik": 1867072,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1867072"
-  },
-  {
     "name": "Loar",
     "symbol": "LOARx",
     "cik": 2000178,
     "url": "https://www.sec.gov/edgar/browse/?CIK=2000178"
+  },
+  {
+    "name": "Kyndryl",
+    "symbol": "KDx",
+    "cik": 1867072,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1867072"
   },
   {
     "name": "Shift4 Payments",
@@ -1158,10 +1152,10 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1032033"
   },
   {
-    "name": "Gentex",
-    "symbol": "GNTXx",
-    "cik": 355811,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
+    "name": "Louisiana-Pacific",
+    "symbol": "LPXx",
+    "cik": 60519,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
   },
   {
     "name": "Gentex",
@@ -2172,16 +2166,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1722482"
   },
   {
-    "name": "Mohawk Industries",
-    "symbol": "MHKx",
-    "cik": 851968,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=851968"
-  },
-  {
     "name": "Tetra Tech",
     "symbol": "TTEKx",
     "cik": 831641,
     "url": "https://www.sec.gov/edgar/browse/?CIK=831641"
+  },
+  {
+    "name": "Mohawk Industries",
+    "symbol": "MHKx",
+    "cik": 851968,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=851968"
   },
   {
     "name": "Viavi Solutions",
@@ -2442,16 +2436,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1037540"
   },
   {
-    "name": "Dycom Industries",
-    "symbol": "DYx",
-    "cik": 67215,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=67215"
-  },
-  {
     "name": "Freedom",
     "symbol": "FRHCx",
     "cik": 924805,
     "url": "https://www.sec.gov/edgar/browse/?CIK=924805"
+  },
+  {
+    "name": "Dycom Industries",
+    "symbol": "DYx",
+    "cik": 67215,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=67215"
   },
   {
     "name": "Advanced Drainage Systems",
@@ -2950,12 +2944,6 @@
     "symbol": "MVLLx",
     "cik": 1689873,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1689873"
-  },
-  {
-    "name": "Micron 2x Long ETF",
-    "symbol": "MUUx",
-    "cik": 1424958,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1424958"
   },
   {
     "name": "AXT",
@@ -4698,6 +4686,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1408198"
   },
   {
+    "name": "Cboe Global Markets",
+    "symbol": "CBOEx",
+    "cik": 1374310,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1374310"
+  },
+  {
     "name": "Revolution Medicines",
     "symbol": "RVMDx",
     "cik": 1628171,
@@ -6330,20 +6324,8 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=857489"
   },
   {
-    "name": "Core MSCI Emerging Markets",
-    "symbol": "IEMGx",
-    "cik": 930667,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=930667"
-  },
-  {
     "name": "S&P Small Cap",
     "symbol": "IJRx",
-    "cik": 1100663,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1100663"
-  },
-  {
-    "name": "Russell 2000",
-    "symbol": "IWMx",
     "cik": 1100663,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1100663"
   },
@@ -6430,6 +6412,12 @@
     "symbol": "PANWx",
     "cik": 1327567,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1327567"
+  },
+  {
+    "name": "Vistra",
+    "symbol": "VSTx",
+    "cik": 1692819,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1692819"
   },
   {
     "name": "Tempus AI",

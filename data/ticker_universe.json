@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-14T15:36:23+00:00",
+  "fetchedAt": "2026-12-16T16:49:39+00:00",
   "universeCount": 50532,
-  "count": 1160,
+  "count": 1159,
   "tickers": [
     {
       "security_type": "Equity",
@@ -2113,6 +2113,18 @@
       "sector": "Financial Services",
       "industry": "Property and Casualty Insurance",
       "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "CBOE",
+      "cik": 1374310,
+      "name": "Cboe Global Markets, Inc.",
+      "name_short": "Cboe Global Markets",
+      "sector": "Financial Services",
+      "industry": "Exchanges",
+      "exchange": "CBOE",
       "seriesid": null,
       "contractid": null
     },
@@ -5178,18 +5190,6 @@
     },
     {
       "security_type": "Equity",
-      "ticker": "GPK",
-      "cik": 1408075,
-      "name": "Graphic Packaging Holding Co",
-      "name_short": "Graphic Packaging Holding",
-      "sector": "Basic Materials",
-      "industry": "Paper Packaging",
-      "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
       "ticker": "GPN",
       "cik": 1123360,
       "name": "Global Payments Inc",
@@ -7014,6 +7014,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "LPX",
+      "cik": 60519,
+      "name": "Louisiana-Pacific Corp",
+      "name_short": "Louisiana-Pacific",
+      "sector": "Industrials",
+      "industry": "Building Products",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "LRCX",
       "cik": 707549,
       "name": "Lam Research Corp",
@@ -8484,18 +8496,6 @@
       "name_short": "OGE Energy",
       "sector": "Utilities",
       "industry": "Regulated Electric Utilities",
-      "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "OGN",
-      "cik": 1821825,
-      "name": "Organon & Co.",
-      "name_short": "Organon",
-      "sector": "Healthcare",
-      "industry": "Pharmaceuticals",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -11118,6 +11118,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "SW",
+      "cik": 2005951,
+      "name": "Smurfit Westrock plc",
+      "name_short": "Smurfit Westrock",
+      "sector": "Basic Materials",
+      "industry": "Paper Packaging",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "SWK",
       "cik": 93556,
       "name": "Stanley Black & Decker, Inc.",
@@ -12366,6 +12378,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "VST",
+      "cik": 1692819,
+      "name": "Vistra Corp.",
+      "name_short": "Vistra",
+      "sector": "Utilities",
+      "industry": "Independent Power Producers",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "VTR",
       "cik": 740260,
       "name": "Ventas, Inc.",
@@ -13326,18 +13350,6 @@
     },
     {
       "security_type": "ETF",
-      "ticker": "IEMG",
-      "cik": 930667,
-      "name": "iShares, Inc.",
-      "name_short": "iShares",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000038923",
-      "contractid": "C000119708"
-    },
-    {
-      "security_type": "ETF",
       "ticker": "IJR",
       "cik": 1100663,
       "name": "iSHARES TRUST",
@@ -13386,18 +13398,6 @@
     },
     {
       "security_type": "ETF",
-      "ticker": "IWM",
-      "cik": 1100663,
-      "name": "iSHARES TRUST",
-      "name_short": "iSHARES TRUST",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000004344",
-      "contractid": "C000012074"
-    },
-    {
-      "security_type": "ETF",
       "ticker": "JAAA",
       "cik": 1500604,
       "name": "Janus Detroit Street Trust",
@@ -13443,18 +13443,6 @@
       "exchange": null,
       "seriesid": "S000018474",
       "contractid": "C000051120"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "MUU",
-      "cik": 1424958,
-      "name": "Direxion Shares ETF Trust",
-      "name_short": "Direxion Shares ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000088050",
-      "contractid": "C000254078"
     },
     {
       "security_type": "ETF",
