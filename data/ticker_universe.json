@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-16T16:49:39+00:00",
-  "universeCount": 50532,
-  "count": 1159,
+  "fetchedAt": "2026-12-18T16:50:04+00:00",
+  "universeCount": 50548,
+  "count": 1163,
   "tickers": [
     {
       "security_type": "Equity",
@@ -5190,6 +5190,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "GPK",
+      "cik": 1408075,
+      "name": "Graphic Packaging Holding Co",
+      "name_short": "Graphic Packaging Holding",
+      "sector": "Basic Materials",
+      "industry": "Paper Packaging",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "GPN",
       "cik": 1123360,
       "name": "Global Payments Inc",
@@ -6613,18 +6625,6 @@
       "sector": "Consumer Staples",
       "industry": "Grocery Stores",
       "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "KRAQ",
-      "cik": 2082119,
-      "name": "KRAKacquisition Corp",
-      "name_short": "KRAKacquisition",
-      "sector": "Financial Services",
-      "industry": "Investment Banking",
-      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -13350,6 +13350,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "IEMG",
+      "cik": 930667,
+      "name": "iShares, Inc.",
+      "name_short": "iShares",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000038923",
+      "contractid": "C000119708"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "IJR",
       "cik": 1100663,
       "name": "iSHARES TRUST",
@@ -13398,6 +13410,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "IWM",
+      "cik": 1100663,
+      "name": "iSHARES TRUST",
+      "name_short": "iSHARES TRUST",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000004344",
+      "contractid": "C000012074"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "JAAA",
       "cik": 1500604,
       "name": "Janus Detroit Street Trust",
@@ -13443,6 +13467,18 @@
       "exchange": null,
       "seriesid": "S000018474",
       "contractid": "C000051120"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "MUU",
+      "cik": 1424958,
+      "name": "Direxion Shares ETF Trust",
+      "name_short": "Direxion Shares ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000088050",
+      "contractid": "C000254078"
     },
     {
       "security_type": "ETF",
@@ -13515,6 +13551,18 @@
       "exchange": null,
       "seriesid": "S000101292",
       "contractid": "C000271435"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "SCHF",
+      "cik": 1454889,
+      "name": "SCHWAB STRATEGIC TRUST",
+      "name_short": "Schwab Strategic Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000026637",
+      "contractid": "C000079984"
     },
     {
       "security_type": "ETF",

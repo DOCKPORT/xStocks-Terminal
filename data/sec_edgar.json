@@ -252,16 +252,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1174610"
   },
   {
-    "name": "Prosperity Bancshares",
-    "symbol": "PBx",
-    "cik": 1068851,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
-  },
-  {
     "name": "SPX Technologies",
     "symbol": "SPXCx",
     "cik": 88205,
     "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
+  },
+  {
+    "name": "Prosperity Bancshares",
+    "symbol": "PBx",
+    "cik": 1068851,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
   },
   {
     "name": "Capricor Therapeutics",
@@ -846,6 +846,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=88121"
   },
   {
+    "name": "Graphic Packaging",
+    "symbol": "GPKx",
+    "cik": 1408075,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1408075"
+  },
+  {
     "name": "Assured Guaranty",
     "symbol": "AGOx",
     "cik": 1273813,
@@ -1152,16 +1158,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1032033"
   },
   {
-    "name": "Louisiana-Pacific",
-    "symbol": "LPXx",
-    "cik": 60519,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
-  },
-  {
     "name": "Gentex",
     "symbol": "GNTXx",
     "cik": 355811,
     "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
+  },
+  {
+    "name": "Louisiana-Pacific",
+    "symbol": "LPXx",
+    "cik": 60519,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
   },
   {
     "name": "TFS Financial",
@@ -2520,16 +2526,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1286681"
   },
   {
-    "name": "Kratos Defense & Security Solutions",
-    "symbol": "KTOSx",
-    "cik": 1069258,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
-  },
-  {
     "name": "Hormel Foods",
     "symbol": "HRLx",
     "cik": 48465,
     "url": "https://www.sec.gov/edgar/browse/?CIK=48465"
+  },
+  {
+    "name": "Kratos Defense & Security Solutions",
+    "symbol": "KTOSx",
+    "cik": 1069258,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
   },
   {
     "name": "Penske Automotive",
@@ -2944,6 +2950,12 @@
     "symbol": "MVLLx",
     "cik": 1689873,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1689873"
+  },
+  {
+    "name": "Micron 2x Long ETF",
+    "symbol": "MUUx",
+    "cik": 1424958,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1424958"
   },
   {
     "name": "AXT",
@@ -6288,12 +6300,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1939965"
   },
   {
-    "name": "KRAQ",
-    "symbol": "KRAQx",
-    "cik": 2082119,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=2082119"
-  },
-  {
     "name": "Bitgo",
     "symbol": "BTGOx",
     "cik": 1740604,
@@ -6324,8 +6330,26 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=857489"
   },
   {
+    "name": "Schwab International Equity",
+    "symbol": "SCHFx",
+    "cik": 1454889,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1454889"
+  },
+  {
+    "name": "Core MSCI Emerging Markets",
+    "symbol": "IEMGx",
+    "cik": 930667,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=930667"
+  },
+  {
     "name": "S&P Small Cap",
     "symbol": "IJRx",
+    "cik": 1100663,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1100663"
+  },
+  {
+    "name": "Russell 2000",
+    "symbol": "IWMx",
     "cik": 1100663,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1100663"
   },
