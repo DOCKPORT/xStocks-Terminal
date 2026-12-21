@@ -1,5 +1,83 @@
 [
   {
+    "name": "Alibaba",
+    "symbol": "BABAx",
+    "cik": 1577552,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1577552"
+  },
+  {
+    "name": "Aptiv",
+    "symbol": "APTVx",
+    "cik": 1521332,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1521332"
+  },
+  {
+    "name": "RBC Bearings",
+    "symbol": "RBCx",
+    "cik": 1324948,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1324948"
+  },
+  {
+    "name": "iShares MSCI Brazil ETF",
+    "symbol": "EWZx",
+    "cik": 930667,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=930667"
+  },
+  {
+    "name": "NetEase",
+    "symbol": "NTESx",
+    "cik": 1110646,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1110646"
+  },
+  {
+    "name": "Elastic",
+    "symbol": "ESTCx",
+    "cik": 1707753,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1707753"
+  },
+  {
+    "name": "Trex",
+    "symbol": "TREXx",
+    "cik": 1069878,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1069878"
+  },
+  {
+    "name": "TKO",
+    "symbol": "TKOx",
+    "cik": 1973266,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1973266"
+  },
+  {
+    "name": "Amcor",
+    "symbol": "AMCRx",
+    "cik": 1748790,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1748790"
+  },
+  {
+    "name": "Maplebear",
+    "symbol": "CARTx",
+    "cik": 1579091,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1579091"
+  },
+  {
+    "name": "BlackBerry",
+    "symbol": "BBx",
+    "cik": 1070235,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1070235"
+  },
+  {
+    "name": "Allegion",
+    "symbol": "ALLEx",
+    "cik": 1579241,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1579241"
+  },
+  {
+    "name": "ProShares Ultra VIX Short-Term Futures ETF",
+    "symbol": "UVXYx",
+    "cik": 1415311,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1415311"
+  },
+  {
     "name": "Smurfit WestRock",
     "symbol": "SWx",
     "cik": 2005951,
@@ -252,16 +330,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1174610"
   },
   {
-    "name": "SPX Technologies",
-    "symbol": "SPXCx",
-    "cik": 88205,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
-  },
-  {
     "name": "Prosperity Bancshares",
     "symbol": "PBx",
     "cik": 1068851,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
+  },
+  {
+    "name": "SPX Technologies",
+    "symbol": "SPXCx",
+    "cik": 88205,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
   },
   {
     "name": "Capricor Therapeutics",
@@ -1020,12 +1098,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1434588"
   },
   {
-    "name": "The Western Union",
-    "symbol": "WUx",
-    "cik": 1365135,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1365135"
-  },
-  {
     "name": "Ralliant",
     "symbol": "RALx",
     "cik": 2041385,
@@ -1258,12 +1330,6 @@
     "symbol": "CARx",
     "cik": 723612,
     "url": "https://www.sec.gov/edgar/browse/?CIK=723612"
-  },
-  {
-    "name": "Iridium Communications",
-    "symbol": "IRDMx",
-    "cik": 1418819,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1418819"
   },
   {
     "name": "GXO Logistics",
@@ -5988,12 +6054,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1137360"
   },
   {
-    "name": "VanEck Gold Miners",
-    "symbol": "GDXx",
-    "cik": 1137360,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1137360"
-  },
-  {
     "name": "SPDR EURO STOXX 50",
     "symbol": "FEZx",
     "cik": 1168164,
@@ -6012,12 +6072,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1485894"
   },
   {
-    "name": "Franklin U.S. Mid Cap Multi-Factor",
-    "symbol": "FLQMx",
-    "cik": 1655589,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
-  },
-  {
     "name": "Franklin U.S. Equity Index",
     "symbol": "USPXx",
     "cik": 1655589,
@@ -6026,12 +6080,6 @@
   {
     "name": "Franklin Small Cap Enhanced",
     "symbol": "FSMLx",
-    "cik": 1655589,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
-  },
-  {
-    "name": "Franklin Senior Loan",
-    "symbol": "FLBLx",
     "cik": 1655589,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
   },
@@ -6100,18 +6148,6 @@
     "symbol": "LNGx",
     "cik": 3570,
     "url": "https://www.sec.gov/edgar/browse/?CIK=3570"
-  },
-  {
-    "name": "VanEck Agribusiness ETF",
-    "symbol": "MOOx",
-    "cik": 1137360,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1137360"
-  },
-  {
-    "name": "SPDR S&P Oil & Gas Exploration & Production ETF",
-    "symbol": "XOPx",
-    "cik": 1064642,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1064642"
   },
   {
     "name": "Vanguard FTSE Europe ETF",
@@ -6610,12 +6646,6 @@
     "symbol": "MSTRx",
     "cik": 1050446,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1050446"
-  },
-  {
-    "name": "TBLL",
-    "symbol": "TBLLx",
-    "cik": 1378872,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1378872"
   },
   {
     "name": "OPEN",

@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-18T16:50:04+00:00",
-  "universeCount": 50548,
-  "count": 1163,
+  "fetchedAt": "2026-12-21T07:11:31+00:00",
+  "universeCount": 50547,
+  "count": 1168,
   "tickers": [
     {
       "security_type": "Equity",
@@ -522,6 +522,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "ALLE",
+      "cik": 1579241,
+      "name": "Allegion plc",
+      "name_short": "Allegion",
+      "sector": "Industrials",
+      "industry": "Building Products",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "ALLY",
       "cik": 40729,
       "name": "Ally Financial Inc.",
@@ -624,6 +636,18 @@
       "name_short": "AMC Entertainment Holdings",
       "sector": "Communication Services",
       "industry": "Movie Theaters",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "AMCR",
+      "cik": 1748790,
+      "name": "Amcor plc",
+      "name_short": "Amcor",
+      "sector": "Basic Materials",
+      "industry": "Plastic Packaging",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -889,6 +913,18 @@
       "sector": "Technology",
       "industry": "Real Estate Software",
       "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "APTV",
+      "cik": 1521332,
+      "name": "Aptiv PLC",
+      "name_short": "Aptiv",
+      "sector": "Industrials",
+      "industry": "Electrical Equipment",
+      "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
     },
@@ -1290,6 +1326,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "BABA",
+      "cik": 1577552,
+      "name": "Alibaba Group Holding Ltd",
+      "name_short": "Alibaba Group Holding",
+      "sector": "Technology",
+      "industry": "Digital Marketplaces",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "BAC",
       "cik": 70858,
       "name": "Bank Of America Corp /De/",
@@ -1356,6 +1404,18 @@
       "name_short": "Baxter International",
       "sector": "Healthcare",
       "industry": "Medical Supplies",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "BB",
+      "cik": 1070235,
+      "name": "BLACKBERRY Ltd",
+      "name_short": "BlackBerry",
+      "sector": "Technology",
+      "industry": "Embedded Software",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -2065,6 +2125,18 @@
       "sector": "Industrials",
       "industry": "HVAC",
       "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "CART",
+      "cik": 1579091,
+      "name": "Maplebear Inc.",
+      "name_short": "Maplebear",
+      "sector": "Technology",
+      "industry": "Digital Marketplaces",
+      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -4104,6 +4176,18 @@
       "name_short": "Essex Property Trust",
       "sector": "Real Estate",
       "industry": "Residential REITs",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "ESTC",
+      "cik": 1707753,
+      "name": "Elastic N.V.",
+      "name_short": "Elastic",
+      "sector": "Technology",
+      "industry": "Data Infrastructure",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -6157,18 +6241,6 @@
       "sector": "Industrials",
       "industry": "Pumps and Valves",
       "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "IRDM",
-      "cik": 1418819,
-      "name": "Iridium Communications Inc.",
-      "name_short": "Iridium Communications",
-      "sector": "Communication Services",
-      "industry": "Satellite Communications",
-      "exchange": "NASDAQ",
       "seriesid": null,
       "contractid": null
     },
@@ -8238,6 +8310,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "NTES",
+      "cik": 1110646,
+      "name": "NetEase, Inc.",
+      "name_short": "NetEase",
+      "sector": "Technology",
+      "industry": "Video Games",
+      "exchange": "NASDAQ",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "NTLA",
       "cik": 1652130,
       "name": "Intellia Therapeutics, Inc.",
@@ -9600,6 +9684,18 @@
       "name_short": "RB Global",
       "sector": "Industrials",
       "industry": "Logistics",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "RBC",
+      "cik": 1324948,
+      "name": "RBC Bearings INC",
+      "name_short": "RBC Bearings",
+      "sector": "Industrials",
+      "industry": "Industrial Machinery",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -11168,8 +11264,8 @@
       "security_type": "Equity",
       "ticker": "SYY",
       "cik": 96021,
-      "name": "Sysco Corp",
-      "name_short": "Sysco",
+      "name": "Sysco Holdings Corp",
+      "name_short": "Sysco Holdings",
       "sector": "Consumer Staples",
       "industry": "Food Distribution",
       "exchange": "NYSE",
@@ -11370,6 +11466,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "TKO",
+      "cik": 1973266,
+      "name": "TKO Group Holdings, Inc.",
+      "name_short": "TKO Group Holdings",
+      "sector": "Communication Services",
+      "industry": "Live Entertainment",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "TKR",
       "cik": 98362,
       "name": "Timken Co",
@@ -11508,6 +11616,18 @@
       "name_short": "Tapestry",
       "sector": "Consumer Discretionary",
       "industry": "Luxury Goods",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
+      "ticker": "TREX",
+      "cik": 1069878,
+      "name": "Trex Co Inc",
+      "name_short": "Trex",
+      "sector": "Industrials",
+      "industry": "Building Products",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -12008,8 +12128,8 @@
       "security_type": "Equity",
       "ticker": "USB",
       "cik": 36104,
-      "name": "Us Bancorp De",
-      "name_short": "U.S. Bancorp",
+      "name": "Us Bancorp \\De\\",
+      "name_short": "Us Bancorp \\De\\",
       "sector": "Financial Services",
       "industry": "Money Center Banks",
       "exchange": "NYSE",
@@ -12858,18 +12978,6 @@
     },
     {
       "security_type": "Equity",
-      "ticker": "WU",
-      "cik": 1365135,
-      "name": "Western Union CO",
-      "name_short": "Western Union",
-      "sector": "Financial Services",
-      "industry": "Money Transfer",
-      "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
       "ticker": "WULF",
       "cik": 1083301,
       "name": "Terawulf Inc.",
@@ -13278,6 +13386,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "EWZ",
+      "cik": 930667,
+      "name": "iShares, Inc.",
+      "name_short": "iShares",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000004264",
+      "contractid": "C000011968"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "FAAA",
       "cik": 1562565,
       "name": "Fidelity Merrimack Street Trust",
@@ -13302,30 +13422,6 @@
     },
     {
       "security_type": "ETF",
-      "ticker": "FLBL",
-      "cik": 1655589,
-      "name": "Franklin Templeton ETF Trust",
-      "name_short": "Franklin Templeton ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000061948",
-      "contractid": "C000200691"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "FLQM",
-      "cik": 1655589,
-      "name": "Franklin Templeton ETF Trust",
-      "name_short": "Franklin Templeton ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000057201",
-      "contractid": "C000181969"
-    },
-    {
-      "security_type": "ETF",
       "ticker": "FSML",
       "cik": 1655589,
       "name": "Franklin Templeton ETF Trust",
@@ -13335,18 +13431,6 @@
       "exchange": null,
       "seriesid": "S000097279",
       "contractid": "C000266461"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "GDX",
-      "cik": 1137360,
-      "name": "VanEck ETF Trust",
-      "name_short": "VanEck ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000009191",
-      "contractid": "C000024980"
     },
     {
       "security_type": "ETF",
@@ -13455,18 +13539,6 @@
       "exchange": null,
       "seriesid": "S000029358",
       "contractid": "C000090201"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "MOO",
-      "cik": 1137360,
-      "name": "VanEck ETF Trust",
-      "name_short": "VanEck ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000018474",
-      "contractid": "C000051120"
     },
     {
       "security_type": "ETF",
@@ -13686,18 +13758,6 @@
     },
     {
       "security_type": "ETF",
-      "ticker": "TBLL",
-      "cik": 1378872,
-      "name": "Invesco Exchange-Traded Fund Trust II",
-      "name_short": "Invesco Exchange-Traded Fund Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000055054",
-      "contractid": "C000173134"
-    },
-    {
-      "security_type": "ETF",
       "ticker": "TMF",
       "cik": 1424958,
       "name": "Direxion Shares ETF Trust",
@@ -13767,6 +13827,18 @@
       "exchange": null,
       "seriesid": "S000053154",
       "contractid": "C000167261"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "UVXY",
+      "cik": 1415311,
+      "name": "ProShares Trust II",
+      "name_short": "ProShares Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
     },
     {
       "security_type": "ETF",
@@ -13863,18 +13935,6 @@
       "exchange": null,
       "seriesid": "S000006410",
       "contractid": "C000017596"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "XOP",
-      "cik": 1064642,
-      "name": "SPDR SERIES TRUST",
-      "name_short": "Spdr Series Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000012319",
-      "contractid": "C000033535"
     },
     {
       "security_type": "ETF",
