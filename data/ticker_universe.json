@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-21T07:11:31+00:00",
-  "universeCount": 50547,
-  "count": 1168,
+  "fetchedAt": "2026-12-23T13:12:40+00:00",
+  "universeCount": 50571,
+  "count": 1173,
   "tickers": [
     {
       "security_type": "Equity",
@@ -7578,18 +7578,6 @@
     },
     {
       "security_type": "Equity",
-      "ticker": "MKTX",
-      "cik": 1278021,
-      "name": "Marketaxess Holdings Inc",
-      "name_short": "Marketaxess Holdings",
-      "sector": "Financial Services",
-      "industry": "Exchanges",
-      "exchange": "NASDAQ",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
       "ticker": "MLI",
       "cik": 89439,
       "name": "Mueller Industries Inc",
@@ -8636,8 +8624,8 @@
       "security_type": "Equity",
       "ticker": "OLED",
       "cik": 1005284,
-      "name": "Universal Display Corp \\Pa\\",
-      "name_short": "Universal Display Corp \\Pa\\",
+      "name": "Universal Display Corp Pa",
+      "name_short": "Universal Display Corp Pa",
       "sector": "Technology",
       "industry": "Semiconductor Materials",
       "exchange": "NASDAQ",
@@ -12978,6 +12966,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "WU",
+      "cik": 1365135,
+      "name": "Western Union CO",
+      "name_short": "Western Union",
+      "sector": "Financial Services",
+      "industry": "Money Transfer",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "WULF",
       "cik": 1083301,
       "name": "Terawulf Inc.",
@@ -13422,6 +13422,30 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "FLBL",
+      "cik": 1655589,
+      "name": "Franklin Templeton ETF Trust",
+      "name_short": "Franklin Templeton ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000061948",
+      "contractid": "C000200691"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "FLQM",
+      "cik": 1655589,
+      "name": "Franklin Templeton ETF Trust",
+      "name_short": "Franklin Templeton ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000057201",
+      "contractid": "C000181969"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "FSML",
       "cik": 1655589,
       "name": "Franklin Templeton ETF Trust",
@@ -13431,6 +13455,18 @@
       "exchange": null,
       "seriesid": "S000097279",
       "contractid": "C000266461"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "GDX",
+      "cik": 1137360,
+      "name": "VanEck ETF Trust",
+      "name_short": "VanEck ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000009191",
+      "contractid": "C000024980"
     },
     {
       "security_type": "ETF",
@@ -13539,6 +13575,18 @@
       "exchange": null,
       "seriesid": "S000029358",
       "contractid": "C000090201"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "MOO",
+      "cik": 1137360,
+      "name": "VanEck ETF Trust",
+      "name_short": "VanEck ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000018474",
+      "contractid": "C000051120"
     },
     {
       "security_type": "ETF",
@@ -13935,6 +13983,18 @@
       "exchange": null,
       "seriesid": "S000006410",
       "contractid": "C000017596"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "XOP",
+      "cik": 1064642,
+      "name": "SPDR SERIES TRUST",
+      "name_short": "Spdr Series Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000012319",
+      "contractid": "C000033535"
     },
     {
       "security_type": "ETF",

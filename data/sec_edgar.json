@@ -1098,6 +1098,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1434588"
   },
   {
+    "name": "The Western Union",
+    "symbol": "WUx",
+    "cik": 1365135,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1365135"
+  },
+  {
     "name": "Ralliant",
     "symbol": "RALx",
     "cik": 2041385,
@@ -1230,16 +1236,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1032033"
   },
   {
-    "name": "Gentex",
-    "symbol": "GNTXx",
-    "cik": 355811,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
-  },
-  {
     "name": "Louisiana-Pacific",
     "symbol": "LPXx",
     "cik": 60519,
     "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
+  },
+  {
+    "name": "Gentex",
+    "symbol": "GNTXx",
+    "cik": 355811,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
   },
   {
     "name": "TFS Financial",
@@ -1426,12 +1432,6 @@
     "symbol": "VIRTx",
     "cik": 1592386,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1592386"
-  },
-  {
-    "name": "MarketAxess",
-    "symbol": "MKTXx",
-    "cik": 1278021,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1278021"
   },
   {
     "name": "Hexcel",
@@ -6054,6 +6054,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1137360"
   },
   {
+    "name": "VanEck Gold Miners",
+    "symbol": "GDXx",
+    "cik": 1137360,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1137360"
+  },
+  {
     "name": "SPDR EURO STOXX 50",
     "symbol": "FEZx",
     "cik": 1168164,
@@ -6072,6 +6078,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1485894"
   },
   {
+    "name": "Franklin U.S. Mid Cap Multi-Factor",
+    "symbol": "FLQMx",
+    "cik": 1655589,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
+  },
+  {
     "name": "Franklin U.S. Equity Index",
     "symbol": "USPXx",
     "cik": 1655589,
@@ -6080,6 +6092,12 @@
   {
     "name": "Franklin Small Cap Enhanced",
     "symbol": "FSMLx",
+    "cik": 1655589,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
+  },
+  {
+    "name": "Franklin Senior Loan",
+    "symbol": "FLBLx",
     "cik": 1655589,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
   },
@@ -6148,6 +6166,18 @@
     "symbol": "LNGx",
     "cik": 3570,
     "url": "https://www.sec.gov/edgar/browse/?CIK=3570"
+  },
+  {
+    "name": "VanEck Agribusiness ETF",
+    "symbol": "MOOx",
+    "cik": 1137360,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1137360"
+  },
+  {
+    "name": "SPDR S&P Oil & Gas Exploration & Production ETF",
+    "symbol": "XOPx",
+    "cik": 1064642,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1064642"
   },
   {
     "name": "Vanguard FTSE Europe ETF",
