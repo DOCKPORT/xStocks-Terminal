@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-23T13:12:40+00:00",
-  "universeCount": 50571,
-  "count": 1173,
+  "fetchedAt": "2026-12-25T17:37:17+00:00",
+  "universeCount": 50563,
+  "count": 1170,
   "tickers": [
     {
       "security_type": "Equity",
@@ -1512,18 +1512,6 @@
       "name_short": "Franklin Templeton",
       "sector": "Financial Services",
       "industry": "Asset Management",
-      "exchange": "NYSE",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "BEPC",
-      "cik": 1791863,
-      "name": "Brookfield Renewable Corp",
-      "name_short": "Brookfield Renewable",
-      "sector": "Utilities",
-      "industry": "Renewable Power Producers",
       "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
@@ -7429,18 +7417,6 @@
       "sector": "Consumer Staples",
       "industry": "Snacks and Confectionery",
       "exchange": "NASDAQ",
-      "seriesid": null,
-      "contractid": null
-    },
-    {
-      "security_type": "Equity",
-      "ticker": "MDT",
-      "cik": 1613103,
-      "name": "Medtronic plc",
-      "name_short": "Medtronic",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "exchange": "NYSE",
       "seriesid": null,
       "contractid": null
     },
@@ -13431,18 +13407,6 @@
       "exchange": null,
       "seriesid": "S000061948",
       "contractid": "C000200691"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "FLQM",
-      "cik": 1655589,
-      "name": "Franklin Templeton ETF Trust",
-      "name_short": "Franklin Templeton ETF Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000057201",
-      "contractid": "C000181969"
     },
     {
       "security_type": "ETF",

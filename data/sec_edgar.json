@@ -330,16 +330,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1174610"
   },
   {
-    "name": "Prosperity Bancshares",
-    "symbol": "PBx",
-    "cik": 1068851,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
-  },
-  {
     "name": "SPX Technologies",
     "symbol": "SPXCx",
     "cik": 88205,
     "url": "https://www.sec.gov/edgar/browse/?CIK=88205"
+  },
+  {
+    "name": "Prosperity Bancshares",
+    "symbol": "PBx",
+    "cik": 1068851,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1068851"
   },
   {
     "name": "Capricor Therapeutics",
@@ -1626,12 +1626,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=876437"
   },
   {
-    "name": "Brookfield Renewable",
-    "symbol": "BEPCx",
-    "cik": 1791863,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1791863"
-  },
-  {
     "name": "Matador Resources",
     "symbol": "MTDRx",
     "cik": 1520006,
@@ -2238,16 +2232,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1722482"
   },
   {
-    "name": "Tetra Tech",
-    "symbol": "TTEKx",
-    "cik": 831641,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=831641"
-  },
-  {
     "name": "Mohawk Industries",
     "symbol": "MHKx",
     "cik": 851968,
     "url": "https://www.sec.gov/edgar/browse/?CIK=851968"
+  },
+  {
+    "name": "Tetra Tech",
+    "symbol": "TTEKx",
+    "cik": 831641,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=831641"
   },
   {
     "name": "Viavi Solutions",
@@ -2508,16 +2502,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1037540"
   },
   {
-    "name": "Freedom",
-    "symbol": "FRHCx",
-    "cik": 924805,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=924805"
-  },
-  {
     "name": "Dycom Industries",
     "symbol": "DYx",
     "cik": 67215,
     "url": "https://www.sec.gov/edgar/browse/?CIK=67215"
+  },
+  {
+    "name": "Freedom",
+    "symbol": "FRHCx",
+    "cik": 924805,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=924805"
   },
   {
     "name": "Advanced Drainage Systems",
@@ -6078,12 +6072,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1485894"
   },
   {
-    "name": "Franklin U.S. Mid Cap Multi-Factor",
-    "symbol": "FLQMx",
-    "cik": 1655589,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
-  },
-  {
     "name": "Franklin U.S. Equity Index",
     "symbol": "USPXx",
     "cik": 1655589,
@@ -6802,12 +6790,6 @@
     "symbol": "HONx",
     "cik": 773840,
     "url": "https://www.sec.gov/edgar/browse/?CIK=773840"
-  },
-  {
-    "name": "Medtronic",
-    "symbol": "MDTx",
-    "cik": 1613103,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1613103"
   },
   {
     "name": "Comcast",

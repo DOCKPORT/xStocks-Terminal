@@ -7,8 +7,8 @@
     "industry": "Digital Marketplaces",
     "exchange": "NYSE",
     "cik": 1577552,
-    "sharesHeld": "479",
-    "circulatingSupply": "322.48295653558729205",
+    "sharesHeld": "498",
+    "circulatingSupply": "341.16086754958729205",
     "price": 85.42,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -49,8 +49,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 930667,
-    "sharesHeld": "4400",
-    "circulatingSupply": "4398.6654406332228258",
+    "sharesHeld": "5068",
+    "circulatingSupply": "5065.4823606408836452",
     "price": 30.045,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0227385719074757
@@ -64,7 +64,7 @@
     "exchange": "NASDAQ",
     "cik": 1110646,
     "sharesHeld": "361",
-    "circulatingSupply": "74.949393497259276683",
+    "circulatingSupply": "71.478592232259276684",
     "price": 111.85,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.005546034466343
@@ -92,7 +92,7 @@
     "exchange": "NYSE",
     "cik": 1069878,
     "sharesHeld": "116",
-    "circulatingSupply": "111.33843985721666155",
+    "circulatingSupply": "111.33843985721666154",
     "price": 53.275,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -175,8 +175,8 @@
     "industry": null,
     "exchange": "NYSE",
     "cik": 1415311,
-    "sharesHeld": "9538",
-    "circulatingSupply": "9463.7973133483099087",
+    "sharesHeld": "9611",
+    "circulatingSupply": "9529.0428941759308312",
     "price": 17.27,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -204,7 +204,7 @@
     "exchange": "NYSE",
     "cik": 14693,
     "sharesHeld": "190",
-    "circulatingSupply": "185.2723334613515184",
+    "circulatingSupply": "185.27233346135151839",
     "price": 27.12,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.005416091954023
@@ -301,8 +301,8 @@
     "industry": null,
     "exchange": "BATS",
     "cik": null,
-    "sharesHeld": "4331",
-    "circulatingSupply": "4314.1808005207196329",
+    "sharesHeld": "4692",
+    "circulatingSupply": "4673.8927022667523455",
     "price": 14.895,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -413,8 +413,8 @@
     "industry": "Online Retail",
     "exchange": "NASDAQ",
     "cik": 1549802,
-    "sharesHeld": "2087",
-    "circulatingSupply": "1688.6560137174935907",
+    "sharesHeld": "2073",
+    "circulatingSupply": "1671.4459158204935907",
     "price": 27.195,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -469,8 +469,8 @@
     "industry": "Semiconductor Design",
     "exchange": "NASDAQ",
     "cik": 1437424,
-    "sharesHeld": "20964",
-    "circulatingSupply": "20915.221176084162707",
+    "sharesHeld": "21071",
+    "circulatingSupply": "21020.291342329826594",
     "price": 3.845,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -540,7 +540,7 @@
     "exchange": "NASDAQ",
     "cik": 2065636,
     "sharesHeld": "182",
-    "circulatingSupply": "181.95659249485224832",
+    "circulatingSupply": "181.95659249485224831",
     "price": 28.15,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.024399323181049
@@ -567,8 +567,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": null,
-    "sharesHeld": "31529",
-    "circulatingSupply": "31439.009940181315864",
+    "sharesHeld": "26243",
+    "circulatingSupply": "26152.265817681315864",
     "price": 6.845,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1
@@ -651,8 +651,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1432353,
-    "sharesHeld": "1461",
-    "circulatingSupply": "1446.3356842591630514",
+    "sharesHeld": "1474",
+    "circulatingSupply": "1456.9548048507824425",
     "price": 65.415,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -666,7 +666,7 @@
     "exchange": "NYSE",
     "cik": 1996862,
     "sharesHeld": "54",
-    "circulatingSupply": "49.052367812816433756",
+    "circulatingSupply": "49.052367812816432756",
     "price": 88.43,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.00727125833165
@@ -693,8 +693,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": null,
-    "sharesHeld": "39992",
-    "circulatingSupply": "39842.681791329645634",
+    "sharesHeld": "40601",
+    "circulatingSupply": "40440.179079875072161",
     "price": 11.09,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1
@@ -791,8 +791,8 @@
     "industry": "IT Services",
     "exchange": "NASDAQ",
     "cik": 38264,
-    "sharesHeld": "21653",
-    "circulatingSupply": "21556.60821532542469",
+    "sharesHeld": "29709",
+    "circulatingSupply": "29595.213863995424691",
     "price": 2.63,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -805,25 +805,11 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1174610,
-    "sharesHeld": "11929",
-    "circulatingSupply": "11928.372344209412289",
+    "sharesHeld": "12486",
+    "circulatingSupply": "12479.636368881174462",
     "price": 40.015,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0165395903850871
-  },
-  {
-    "name": "Prosperity Bancshares",
-    "symbol": "PBx",
-    "listingCountry": "US",
-    "sector": "Financial Services",
-    "industry": "Regional Banks",
-    "exchange": "NYSE",
-    "cik": 1068851,
-    "sharesHeld": "52",
-    "circulatingSupply": "46.422366950935065679",
-    "price": 62.55,
-    "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
-    "multiplier": 1.0070807649755018
   },
   {
     "name": "SPX Technologies",
@@ -838,6 +824,20 @@
     "price": 158.02,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
+  },
+  {
+    "name": "Prosperity Bancshares",
+    "symbol": "PBx",
+    "listingCountry": "US",
+    "sector": "Financial Services",
+    "industry": "Regional Banks",
+    "exchange": "NYSE",
+    "cik": 1068851,
+    "sharesHeld": "52",
+    "circulatingSupply": "46.422366950935065679",
+    "price": 62.55,
+    "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
+    "multiplier": 1.0070807649755018
   },
   {
     "name": "Capricor Therapeutics",
@@ -945,8 +945,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1689873,
-    "sharesHeld": "37539",
-    "circulatingSupply": "37156.391025840339548",
+    "sharesHeld": "40016",
+    "circulatingSupply": "39623.996511208754276",
     "price": 10.715,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -973,8 +973,8 @@
     "industry": "Consumer Electronics",
     "exchange": "NASDAQ",
     "cik": 1500435,
-    "sharesHeld": "266062",
-    "circulatingSupply": "265322.80900113854998",
+    "sharesHeld": "138828",
+    "circulatingSupply": "138080.47042624277448",
     "price": 0.4759,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -988,7 +988,7 @@
     "exchange": "NASDAQ",
     "cik": 1807794,
     "sharesHeld": "1362",
-    "circulatingSupply": "1273.4674969399128066",
+    "circulatingSupply": "1273.4674969399128065",
     "price": 92.4,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -1057,8 +1057,8 @@
     "industry": "Money Center Banks",
     "exchange": "NYSE",
     "cik": 1691493,
-    "sharesHeld": "881",
-    "circulatingSupply": "871.5738088140473244",
+    "sharesHeld": "879",
+    "circulatingSupply": "869.1123544924773244",
     "price": 13.18,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -1282,10 +1282,10 @@
     "exchange": "NYSE",
     "cik": 884887,
     "sharesHeld": "24",
-    "circulatingSupply": "18.024076106575694998",
+    "circulatingSupply": "18.111399236189929678",
     "price": 312.795,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
+    "multiplier": 1.0048448047543683
   },
   {
     "name": "Turtle Beach",
@@ -1673,11 +1673,11 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1805526,
-    "sharesHeld": "33945",
-    "circulatingSupply": "33924.853297913492722",
+    "sharesHeld": "33419",
+    "circulatingSupply": "33404.835185867741613",
     "price": 9.95,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.0237050774596392
+    "multiplier": 1.0247986992158546
   },
   {
     "name": "Lucid",
@@ -1925,8 +1925,8 @@
     "industry": "Office Equipment",
     "exchange": "NASDAQ",
     "cik": 1770450,
-    "sharesHeld": "4704",
-    "circulatingSupply": "4492.5510883950495466",
+    "sharesHeld": "9595",
+    "circulatingSupply": "9346.8330388650495466",
     "price": 1.355,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -2373,8 +2373,8 @@
     "industry": "Broadband and Cable",
     "exchange": "NASDAQ",
     "cik": 1570585,
-    "sharesHeld": "596",
-    "circulatingSupply": "590.49737649456046084",
+    "sharesHeld": "553",
+    "circulatingSupply": "546.50929949456046084",
     "price": 12.745,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -2430,7 +2430,7 @@
     "exchange": "NASDAQ",
     "cik": 1607678,
     "sharesHeld": "190",
-    "circulatingSupply": "184.62165888782308034",
+    "circulatingSupply": "184.62165888782308035",
     "price": 28.075,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -3340,7 +3340,7 @@
     "exchange": "NYSE",
     "cik": 794367,
     "sharesHeld": "222",
-    "circulatingSupply": "221.4258648309778532",
+    "circulatingSupply": "221.42586483097785321",
     "price": 17.99,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.007245945945946
@@ -3382,10 +3382,10 @@
     "exchange": "NYSE",
     "cik": 899689,
     "sharesHeld": "152",
-    "circulatingSupply": "149.17426170891430652",
+    "circulatingSupply": "151.20293767544668873",
     "price": 38,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
+    "multiplier": 1.0135993699133632
   },
   {
     "name": "Eagle Materials",
@@ -3550,7 +3550,7 @@
     "exchange": "NYSE",
     "cik": 12659,
     "sharesHeld": "114",
-    "circulatingSupply": "112.57460472927247526",
+    "circulatingSupply": "112.57460472927247527",
     "price": 46.9,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0072245905317478
@@ -3676,7 +3676,7 @@
     "exchange": "NYSE",
     "cik": 1897762,
     "sharesHeld": "135",
-    "circulatingSupply": "132.04084796343625326",
+    "circulatingSupply": "132.04084796343625325",
     "price": 27.395,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0024204322200394
@@ -3864,20 +3864,6 @@
     "multiplier": 1.00426982418371
   },
   {
-    "name": "Brookfield Renewable",
-    "symbol": "BEPCx",
-    "listingCountry": "US",
-    "sector": "Utilities",
-    "industry": "Renewable Power Producers",
-    "exchange": "NYSE",
-    "cik": 1791863,
-    "sharesHeld": "5",
-    "circulatingSupply": "1.166399031401613581",
-    "price": 36.15,
-    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.0084799538505913
-  },
-  {
     "name": "Matador Resources",
     "symbol": "MTDRx",
     "listingCountry": "US",
@@ -3956,7 +3942,7 @@
     "exchange": "NYSE",
     "cik": 37808,
     "sharesHeld": "296",
-    "circulatingSupply": "293.91936095201050192",
+    "circulatingSupply": "293.91936095201050191",
     "price": 15.355,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0052999417588817
@@ -4263,8 +4249,8 @@
     "industry": "Nuclear Equipment",
     "exchange": "NASDAQ",
     "cik": 2088896,
-    "sharesHeld": "2445",
-    "circulatingSupply": "2432.607439763275115",
+    "sharesHeld": "694",
+    "circulatingSupply": "680.99350166744149065",
     "price": 9.86,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -4320,7 +4306,7 @@
     "exchange": "NASDAQ",
     "cik": 2019410,
     "sharesHeld": "175",
-    "circulatingSupply": "171.90635679692245241",
+    "circulatingSupply": "171.90635679692245242",
     "price": 16.9,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -4613,7 +4599,7 @@
     "industry": "Regional Banks",
     "exchange": "NASDAQ",
     "cik": 22356,
-    "sharesHeld": "110.8",
+    "sharesHeld": "110",
     "circulatingSupply": "96.355124623809179802",
     "price": null,
     "priceUpdatedAt": null,
@@ -4712,7 +4698,7 @@
     "exchange": "NYSE",
     "cik": 24545,
     "sharesHeld": "133",
-    "circulatingSupply": "131.56672570016413937",
+    "circulatingSupply": "131.56672570016413938",
     "price": 36.2,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.008502024291498
@@ -4852,7 +4838,7 @@
     "exchange": "NASDAQ",
     "cik": 1368622,
     "sharesHeld": "117",
-    "circulatingSupply": "110.72070602631215699",
+    "circulatingSupply": "110.720706026312157",
     "price": 139.5,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -5174,7 +5160,7 @@
     "exchange": "NASDAQ",
     "cik": 1341766,
     "sharesHeld": "222",
-    "circulatingSupply": "218.32380820548643608",
+    "circulatingSupply": "218.32380820548643607",
     "price": 35.37,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -5292,20 +5278,6 @@
     "multiplier": 1
   },
   {
-    "name": "Tetra Tech",
-    "symbol": "TTEKx",
-    "listingCountry": "US",
-    "sector": "Industrials",
-    "industry": "Consulting",
-    "exchange": "NASDAQ",
-    "cik": 831641,
-    "sharesHeld": "152",
-    "circulatingSupply": "149.51285472270957159",
-    "price": 34.15,
-    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.0013721753335147
-  },
-  {
     "name": "Mohawk Industries",
     "symbol": "MHKx",
     "listingCountry": "US",
@@ -5318,6 +5290,20 @@
     "price": 137.945,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
+  },
+  {
+    "name": "Tetra Tech",
+    "symbol": "TTEKx",
+    "listingCountry": "US",
+    "sector": "Industrials",
+    "industry": "Consulting",
+    "exchange": "NASDAQ",
+    "cik": 831641,
+    "sharesHeld": "152",
+    "circulatingSupply": "149.51285472270957159",
+    "price": 34.15,
+    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
+    "multiplier": 1.0013721753335147
   },
   {
     "name": "Viavi Solutions",
@@ -5384,10 +5370,10 @@
     "exchange": "NYSE",
     "cik": 102729,
     "sharesHeld": "14",
-    "circulatingSupply": "10.677578254087693892",
+    "circulatingSupply": "10.691541460237956834",
     "price": 402.25,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
+    "multiplier": 1.0013077128369363
   },
   {
     "name": "Rambus",
@@ -5412,7 +5398,7 @@
     "exchange": "NYSE",
     "cik": 1766502,
     "sharesHeld": "269",
-    "circulatingSupply": "259.37569642247280922",
+    "circulatingSupply": "259.37569642247280921",
     "price": 27.57,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -5510,10 +5496,10 @@
     "exchange": "NYSE",
     "cik": 30625,
     "sharesHeld": "84",
-    "circulatingSupply": "70.497077722163446917",
+    "circulatingSupply": "70.625542400535390417",
     "price": 77.75,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
+    "multiplier": 1.001822269553899
   },
   {
     "name": "Acuity",
@@ -5748,7 +5734,7 @@
     "exchange": "NASDAQ",
     "cik": 1599298,
     "sharesHeld": "266",
-    "circulatingSupply": "262.45569122007619933",
+    "circulatingSupply": "262.45569122007619934",
     "price": 22.88,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -5818,7 +5804,7 @@
     "exchange": "NASDAQ",
     "cik": 1031308,
     "sharesHeld": "146",
-    "circulatingSupply": "142.2135867250185984",
+    "circulatingSupply": "142.21358672501859839",
     "price": 39,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0013374731311202
@@ -5845,8 +5831,8 @@
     "industry": "Rare Earths",
     "exchange": "NYSE",
     "cik": 1801368,
-    "sharesHeld": "6104",
-    "circulatingSupply": "6081.5326104021885073",
+    "sharesHeld": "4241",
+    "circulatingSupply": "4209.8231478928218381",
     "price": 43.44,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -5922,20 +5908,6 @@
     "multiplier": 1
   },
   {
-    "name": "Freedom",
-    "symbol": "FRHCx",
-    "listingCountry": "US",
-    "sector": "Financial Services",
-    "industry": "Money Center Banks",
-    "exchange": "NASDAQ",
-    "cik": 924805,
-    "sharesHeld": "26",
-    "circulatingSupply": "21.251160683219770943",
-    "price": 192.255,
-    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
-  },
-  {
     "name": "Dycom Industries",
     "symbol": "DYx",
     "listingCountry": "US",
@@ -5946,6 +5918,20 @@
     "sharesHeld": "32",
     "circulatingSupply": "28.075247968541822379",
     "price": 177.5,
+    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
+    "multiplier": 1
+  },
+  {
+    "name": "Freedom",
+    "symbol": "FRHCx",
+    "listingCountry": "US",
+    "sector": "Financial Services",
+    "industry": "Money Center Banks",
+    "exchange": "NASDAQ",
+    "cik": 924805,
+    "sharesHeld": "26",
+    "circulatingSupply": "21.251160683219770943",
+    "price": 192.255,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
   },
@@ -6532,7 +6518,7 @@
     "exchange": "NYSE",
     "cik": 914208,
     "sharesHeld": "178",
-    "circulatingSupply": "175.1242739450923419",
+    "circulatingSupply": "175.12427394509234189",
     "price": 27.675,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.007551808921672
@@ -7036,7 +7022,7 @@
     "exchange": "NASDAQ",
     "cik": 1709048,
     "sharesHeld": "137",
-    "circulatingSupply": "132.19639767481862819",
+    "circulatingSupply": "132.1963976748186282",
     "price": 37.515,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0030379746835443
@@ -7161,8 +7147,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1689873,
-    "sharesHeld": "11197",
-    "circulatingSupply": "11183.392080097744235",
+    "sharesHeld": "16315",
+    "circulatingSupply": "16295.745714804988622",
     "price": 9.525,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -7189,8 +7175,8 @@
     "industry": "Semiconductor Materials",
     "exchange": "NASDAQ",
     "cik": 1051627,
-    "sharesHeld": "3212",
-    "circulatingSupply": "3128.0318571365866512",
+    "sharesHeld": "3950",
+    "circulatingSupply": "3863.6854769311768551",
     "price": 34.275,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -7203,8 +7189,8 @@
     "industry": "Social Media",
     "exchange": "NASDAQ",
     "cik": 1849635,
-    "sharesHeld": "13709",
-    "circulatingSupply": "13684.469873797389069",
+    "sharesHeld": "14066",
+    "circulatingSupply": "14038.920129603187817",
     "price": 2.425,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -7217,8 +7203,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1424958,
-    "sharesHeld": "143426",
-    "circulatingSupply": "143280.68535646076778",
+    "sharesHeld": "143456",
+    "circulatingSupply": "143310.67213892096601",
     "price": 6.455,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1
@@ -7232,7 +7218,7 @@
     "exchange": "NASDAQ",
     "cik": 1689873,
     "sharesHeld": "79226",
-    "circulatingSupply": "79131.389959559127972",
+    "circulatingSupply": "79131.388277019127972",
     "price": 4.825,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -7245,8 +7231,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1424958,
-    "sharesHeld": "68405",
-    "circulatingSupply": "68313.331856055526332",
+    "sharesHeld": "68409",
+    "circulatingSupply": "68315.957657259818896",
     "price": 38.92,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0091848165965123
@@ -7259,8 +7245,8 @@
     "industry": null,
     "exchange": "BATS",
     "cik": 1587982,
-    "sharesHeld": "64688.875",
-    "circulatingSupply": "64552.012170581769135",
+    "sharesHeld": "71699",
+    "circulatingSupply": "71625.981206309266211",
     "price": 14.385,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 0.125
@@ -7581,8 +7567,8 @@
     "industry": "Heavy Equipment",
     "exchange": "IBIS",
     "cik": null,
-    "sharesHeld": "110",
-    "circulatingSupply": "105.87355210757153362",
+    "sharesHeld": "943",
+    "circulatingSupply": "927.73234168757153362",
     "price": 51.6092129,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -8562,7 +8548,7 @@
     "exchange": "EPA",
     "cik": null,
     "sharesHeld": "84",
-    "circulatingSupply": "4.052805399611563138",
+    "circulatingSupply": "3.906797561611563138",
     "price": 1275.7421025,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -8589,8 +8575,8 @@
     "industry": "Commercial Aerospace",
     "exchange": "EPA",
     "cik": null,
-    "sharesHeld": "50",
-    "circulatingSupply": "44.256621629846427793",
+    "sharesHeld": "254",
+    "circulatingSupply": "232.9934497798464278",
     "price": 224.42276325,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -8618,7 +8604,7 @@
     "exchange": "EPA",
     "cik": null,
     "sharesHeld": "103",
-    "circulatingSupply": "19.606236526168361937",
+    "circulatingSupply": "19.405191556168361937",
     "price": 397.833722125,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -9534,20 +9520,6 @@
     "multiplier": 1
   },
   {
-    "name": "BT",
-    "symbol": "BT.Ax",
-    "listingCountry": "GB",
-    "sector": "Communication Services",
-    "industry": "Broadband and Cable",
-    "exchange": "LSE",
-    "cik": null,
-    "sharesHeld": "1876",
-    "circulatingSupply": "1865.1282339329613646",
-    "price": 2.87723799,
-    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
-  },
-  {
     "name": "Bunzl",
     "symbol": "BNZLx",
     "listingCountry": "GB",
@@ -9614,20 +9586,6 @@
     "sharesHeld": "203",
     "circulatingSupply": "200.65779954810707268",
     "price": 27.3813001,
-    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1
-  },
-  {
-    "name": "British American Tobacco",
-    "symbol": "BATSx",
-    "listingCountry": "GB",
-    "sector": "Consumer Staples",
-    "industry": "Tobacco",
-    "exchange": "LSE",
-    "cik": null,
-    "sharesHeld": "284",
-    "circulatingSupply": "281.76643613203020339",
-    "price": 57.716145,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
   },
@@ -9989,8 +9947,8 @@
     "industry": "Money Center Banks",
     "exchange": "HKEX",
     "cik": null,
-    "sharesHeld": "107416",
-    "circulatingSupply": "107354.17601459304504",
+    "sharesHeld": "106936",
+    "circulatingSupply": "106874.08211933376672",
     "price": 0.7452210875,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1.020715667311412
@@ -10088,7 +10046,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "2340",
-    "circulatingSupply": "2333.479390838905292",
+    "circulatingSupply": "2333.4793908389052921",
     "price": 2.090448875,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10242,7 +10200,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "4604",
-    "circulatingSupply": "4594.6901752343428427",
+    "circulatingSupply": "4594.6901752343428428",
     "price": 1.0624506516877945,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1.0202702702702702
@@ -10256,7 +10214,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "4301",
-    "circulatingSupply": "4292.8635115084576697",
+    "circulatingSupply": "4292.8635115084576696",
     "price": 1.0586208506003048,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10368,7 +10326,7 @@
     "exchange": "HKEX",
     "cik": 894315,
     "sharesHeld": "943",
-    "circulatingSupply": "938.30692437860087291",
+    "circulatingSupply": "938.30692437860087292",
     "price": 5.508555175633281,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1.022431583669807
@@ -10396,7 +10354,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "3907",
-    "circulatingSupply": "3899.1045654408022683",
+    "circulatingSupply": "3899.1045654408022684",
     "price": 1.2376664217163191,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1.0390625
@@ -10410,7 +10368,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "2022",
-    "circulatingSupply": "2016.9461949260832959",
+    "circulatingSupply": "2016.9461949260832958",
     "price": 2.4702264322032774,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10479,8 +10437,8 @@
     "industry": "Meat and Poultry",
     "exchange": "HKEX",
     "cik": null,
-    "sharesHeld": "6009",
-    "circulatingSupply": "5886.5262062750771879",
+    "sharesHeld": "6048",
+    "circulatingSupply": "5925.3701414569277744",
     "price": 0.8294663203182192,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1.029261155816
@@ -10676,7 +10634,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "822",
-    "circulatingSupply": "815.91174513561978514",
+    "circulatingSupply": "815.91174513561978513",
     "price": 6.13666427,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10717,8 +10675,8 @@
     "industry": "Ride-Hailing and Delivery",
     "exchange": "HKEX",
     "cik": null,
-    "sharesHeld": "13246",
-    "circulatingSupply": "12562.464954841194982",
+    "sharesHeld": "13135",
+    "circulatingSupply": "12449.841217785194982",
     "price": 8.856481875,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10815,8 +10773,8 @@
     "industry": "Toys",
     "exchange": "HKEX",
     "cik": null,
-    "sharesHeld": "53661",
-    "circulatingSupply": "53601.362660433772355",
+    "sharesHeld": "53348",
+    "circulatingSupply": "53280.301950874772354",
     "price": 18.351125,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10886,7 +10844,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "501",
-    "circulatingSupply": "497.18540942358226171",
+    "circulatingSupply": "497.1854094235822617",
     "price": 9.973453066003925,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -10942,7 +10900,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "7440",
-    "circulatingSupply": "7414.1286165454255171",
+    "circulatingSupply": "7414.128616545425517",
     "price": 0.6667053905562305,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1.0251564996086093
@@ -11011,8 +10969,8 @@
     "industry": "Smartphones and Wearables",
     "exchange": "HKEX",
     "cik": null,
-    "sharesHeld": "795326",
-    "circulatingSupply": "794169.23496820700698",
+    "sharesHeld": "791931",
+    "circulatingSupply": "790752.98300394868023",
     "price": 3.15450331,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -11040,7 +10998,7 @@
     "exchange": "HKEX",
     "cik": null,
     "sharesHeld": "778",
-    "circulatingSupply": "771.20184027814673819",
+    "circulatingSupply": "771.20184027814673818",
     "price": 6.333242694395528,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -11067,8 +11025,8 @@
     "industry": "Social Media",
     "exchange": "HKEX",
     "cik": null,
-    "sharesHeld": "11523",
-    "circulatingSupply": "11507.434314410009451",
+    "sharesHeld": "11687",
+    "circulatingSupply": "11663.467899056009451",
     "price": 44.693978377502006,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -11081,8 +11039,8 @@
     "industry": "Cloud Platforms",
     "exchange": "NASDAQ",
     "cik": 1769628,
-    "sharesHeld": "30158",
-    "circulatingSupply": "30120.098830598163239",
+    "sharesHeld": "29881",
+    "circulatingSupply": "29838.194660280823992",
     "price": 52.355,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11095,8 +11053,8 @@
     "industry": "Life Sciences Tools",
     "exchange": "NASDAQ",
     "cik": 1581280,
-    "sharesHeld": "470",
-    "circulatingSupply": "468.54795297727775666",
+    "sharesHeld": "645",
+    "circulatingSupply": "643.68044540095039182",
     "price": 127.49,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11109,8 +11067,8 @@
     "industry": "Server and Storage Hardware",
     "exchange": "NASDAQ",
     "cik": 2021728,
-    "sharesHeld": "11307",
-    "circulatingSupply": "11289.025577697462747",
+    "sharesHeld": "11148",
+    "circulatingSupply": "11127.737839538693789",
     "price": 126.99,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11123,8 +11081,8 @@
     "industry": "Cloud Platforms",
     "exchange": "NASDAQ",
     "cik": 2068385,
-    "sharesHeld": "11798",
-    "circulatingSupply": "11785.084290826871622",
+    "sharesHeld": "11812",
+    "circulatingSupply": "11793.799127176871621",
     "price": 32.825,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1
@@ -11137,8 +11095,8 @@
     "industry": "Solar Equipment",
     "exchange": "NYSE",
     "cik": 1992243,
-    "sharesHeld": "6657",
-    "circulatingSupply": "6537.6804023872175136",
+    "sharesHeld": "11332",
+    "circulatingSupply": "11204.469216903524922",
     "price": 0.5699,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11151,8 +11109,8 @@
     "industry": "Cloud Platforms",
     "exchange": "NASDAQ",
     "cik": 1513845,
-    "sharesHeld": "27079",
-    "circulatingSupply": "27051.12083909794897",
+    "sharesHeld": "27091",
+    "circulatingSupply": "27061.421038634338651",
     "price": 93.265,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11179,8 +11137,8 @@
     "industry": "Networking Equipment",
     "exchange": "NASDAQ",
     "cik": 1158114,
-    "sharesHeld": "21821",
-    "circulatingSupply": "21796.358339576840398",
+    "sharesHeld": "22645",
+    "circulatingSupply": "22618.989162226840398",
     "price": 31.56,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11207,8 +11165,8 @@
     "industry": "Fuel Cells",
     "exchange": "NYSE",
     "cik": 1664703,
-    "sharesHeld": "5896",
-    "circulatingSupply": "5890.0100166723349356",
+    "sharesHeld": "5875",
+    "circulatingSupply": "5867.1442859138957091",
     "price": 204.704,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -11221,8 +11179,8 @@
     "industry": "Quick-Service Restaurants",
     "exchange": "NYSE",
     "cik": 2127043,
-    "sharesHeld": "26645",
-    "circulatingSupply": "26529.328249995062659",
+    "sharesHeld": "26622",
+    "circulatingSupply": "26570.096657754479599",
     "price": 19.845,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1.0116611137553546
@@ -11235,8 +11193,8 @@
     "industry": "Semiconductor Manufacturing",
     "exchange": "NASDAQ",
     "cik": 2120882,
-    "sharesHeld": "68575",
-    "circulatingSupply": "68504.356827934316899",
+    "sharesHeld": "68578",
+    "circulatingSupply": "68506.607312312315741",
     "price": 125.045,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0098313374314054
@@ -11250,7 +11208,7 @@
     "exchange": "NASDAQ",
     "cik": 1701605,
     "sharesHeld": "280",
-    "circulatingSupply": "236.82498294450748418",
+    "circulatingSupply": "236.82498294450748417",
     "price": 47.5,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0058973452106246
@@ -11390,10 +11348,10 @@
     "exchange": "NYSE",
     "cik": 63754,
     "sharesHeld": "116",
-    "circulatingSupply": "109.57871049152505961",
+    "circulatingSupply": "110.3921769012845872",
     "price": 46.78,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.007371654234
+    "multiplier": 1.0148499590907325
   },
   {
     "name": "J.M. Smucker",
@@ -11446,7 +11404,7 @@
     "exchange": "NYSE",
     "cik": 36966,
     "sharesHeld": "227",
-    "circulatingSupply": "221.02973267261639511",
+    "circulatingSupply": "221.02973267261639512",
     "price": 20.24,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0105465100587192
@@ -11726,10 +11684,10 @@
     "exchange": "NYSE",
     "cik": 895417,
     "sharesHeld": "90",
-    "circulatingSupply": "83.72269129027731669",
+    "circulatingSupply": "84.223616010916472442",
     "price": 60.33,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.006376994123
+    "multiplier": 1.012398290224088
   },
   {
     "name": "Align Technology",
@@ -11922,7 +11880,7 @@
     "exchange": "NASDAQ",
     "cik": 1575965,
     "sharesHeld": "144",
-    "circulatingSupply": "130.74957041811393693",
+    "circulatingSupply": "130.74957041811393694",
     "price": 37.38,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.029527897185684
@@ -11964,7 +11922,7 @@
     "exchange": "NYSE",
     "cik": 765880,
     "sharesHeld": "288",
-    "circulatingSupply": "270.02259984977691649",
+    "circulatingSupply": "270.0225998497769165",
     "price": 20.585,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0179150301862359
@@ -12090,7 +12048,7 @@
     "exchange": "NYSE",
     "cik": 1331875,
     "sharesHeld": "132",
-    "circulatingSupply": "128.21087156525734112",
+    "circulatingSupply": "128.21087156525734113",
     "price": 41.415,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.017509362757112
@@ -12621,8 +12579,8 @@
     "industry": "Social Media",
     "exchange": "NYSE",
     "cik": 1713445,
-    "sharesHeld": "1987",
-    "circulatingSupply": "1979.2776236802273761",
+    "sharesHeld": "1986",
+    "circulatingSupply": "1982.8859226356049454",
     "price": 113.82,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -12762,7 +12720,7 @@
     "exchange": "NASDAQ",
     "cik": 1120193,
     "sharesHeld": "157",
-    "circulatingSupply": "146.05893423397407206",
+    "circulatingSupply": "146.05893423397407205",
     "price": 113.88,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0043078189501802
@@ -12846,7 +12804,7 @@
     "exchange": "NASDAQ",
     "cik": 1660134,
     "sharesHeld": "633",
-    "circulatingSupply": "631.02068457016803909",
+    "circulatingSupply": "631.12376516218324209",
     "price": 228.45,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -13154,7 +13112,7 @@
     "exchange": "NYSE",
     "cik": 1937926,
     "sharesHeld": "115",
-    "circulatingSupply": "111.25538340645597714",
+    "circulatingSupply": "111.25538340645597715",
     "price": 51.05,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0143182908623667
@@ -13167,8 +13125,8 @@
     "industry": "Homebuilders",
     "exchange": "NYSE",
     "cik": 920760,
-    "sharesHeld": "82",
-    "circulatingSupply": "65.378303102626530955",
+    "sharesHeld": "146",
+    "circulatingSupply": "128.96016092099452037",
     "price": 63.02,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.004521379667
@@ -13238,7 +13196,7 @@
     "exchange": "NYSE",
     "cik": 320187,
     "sharesHeld": "3912",
-    "circulatingSupply": "3591.1790636735584392",
+    "circulatingSupply": "3591.1790636735584503",
     "price": 32.735,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.01531868710705
@@ -13280,7 +13238,7 @@
     "exchange": "NASDAQ",
     "cik": 1103982,
     "sharesHeld": "96",
-    "circulatingSupply": "79.005054996762459154",
+    "circulatingSupply": "79.005054996762464452",
     "price": 62.92,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.006136210384
@@ -13714,10 +13672,10 @@
     "exchange": "NYSE",
     "cik": 75677,
     "sharesHeld": "28",
-    "circulatingSupply": "21.24719941841020737",
+    "circulatingSupply": "21.342993825167498792",
     "price": 213.41,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.00450141473
+    "multiplier": 1.009030275932646
   },
   {
     "name": "Illumina",
@@ -13769,8 +13727,8 @@
     "industry": "Biotechnology",
     "exchange": "NASDAQ",
     "cik": 1682852,
-    "sharesHeld": "1908",
-    "circulatingSupply": "1905.3909091654126588",
+    "sharesHeld": "1879",
+    "circulatingSupply": "1875.1646896454126588",
     "price": 248.82,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -13798,7 +13756,7 @@
     "exchange": "NASDAQ",
     "cik": 1637459,
     "sharesHeld": "240",
-    "circulatingSupply": "221.28498094658906002",
+    "circulatingSupply": "221.28498094658906003",
     "price": 23.705,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0221380995738252
@@ -13938,7 +13896,7 @@
     "exchange": "NYSE",
     "cik": 1751788,
     "sharesHeld": "177",
-    "circulatingSupply": "171.46530963817793639",
+    "circulatingSupply": "171.4653096381779364",
     "price": 25.955,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0162078821184586
@@ -13980,7 +13938,7 @@
     "exchange": "NYSE",
     "cik": 92380,
     "sharesHeld": "143",
-    "circulatingSupply": "127.98232694106605684",
+    "circulatingSupply": "127.98232694106605683",
     "price": 42.015,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.006329403477022
@@ -14106,7 +14064,7 @@
     "exchange": "NASDAQ",
     "cik": 1792044,
     "sharesHeld": "287",
-    "circulatingSupply": "278.07246639142928108",
+    "circulatingSupply": "278.07246639142928107",
     "price": 19.735,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0095123810340352
@@ -14204,7 +14162,7 @@
     "exchange": "NYSE",
     "cik": 106535,
     "sharesHeld": "271",
-    "circulatingSupply": "260.3198529350525298",
+    "circulatingSupply": "260.31985293505252981",
     "price": 18.9,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0135028800053143
@@ -14442,7 +14400,7 @@
     "exchange": "NYSE",
     "cik": 1031296,
     "sharesHeld": "121",
-    "circulatingSupply": "113.34489202708647446",
+    "circulatingSupply": "113.34489202708647447",
     "price": 44.785,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0138279806000703
@@ -14707,8 +14665,8 @@
     "industry": "Productivity Software",
     "exchange": "NASDAQ",
     "cik": 2004711,
-    "sharesHeld": "17426",
-    "circulatingSupply": "17397.722692037301784",
+    "sharesHeld": "17429",
+    "circulatingSupply": "17400.158758926436609",
     "price": 41.72,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -15211,8 +15169,8 @@
     "industry": "Integrated Oil and Gas",
     "exchange": "NYSE",
     "cik": 797468,
-    "sharesHeld": "923",
-    "circulatingSupply": "908.23674229955485218",
+    "sharesHeld": "924",
+    "circulatingSupply": "908.44717977383238565",
     "price": 51.795,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.006811851069676
@@ -15225,8 +15183,8 @@
     "industry": "Video Games",
     "exchange": "NASDAQ",
     "cik": 946581,
-    "sharesHeld": "4808",
-    "circulatingSupply": "4797.7849337360469036",
+    "sharesHeld": "4792",
+    "circulatingSupply": "4783.6247571254562451",
     "price": 213.245,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -15268,7 +15226,7 @@
     "exchange": "NYSE",
     "cik": 1137774,
     "sharesHeld": "51",
-    "circulatingSupply": "44.678817336504938137",
+    "circulatingSupply": "44.678817336504945824",
     "price": 109.895,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0163590884523357
@@ -15379,8 +15337,8 @@
     "industry": "Cybersecurity Software",
     "exchange": "NASDAQ",
     "cik": 1069183,
-    "sharesHeld": "79",
-    "circulatingSupply": "64.938993226063562154",
+    "sharesHeld": "83",
+    "circulatingSupply": "65.491366286063562154",
     "price": 430,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -15408,10 +15366,10 @@
     "exchange": "NYSE",
     "cik": 49071,
     "sharesHeld": "21",
-    "circulatingSupply": "12.136212574456987538",
+    "circulatingSupply": "12.153505756188510578",
     "price": 425.5,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.001483619121
+    "multiplier": 1.0029106572616349
   },
   {
     "name": "Roper Technologies",
@@ -15632,7 +15590,7 @@
     "exchange": "NASDAQ",
     "cik": 49196,
     "sharesHeld": "346",
-    "circulatingSupply": "331.06091346961139827",
+    "circulatingSupply": "331.06091346961139826",
     "price": 13.32,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0152167955399058
@@ -15646,7 +15604,7 @@
     "exchange": "NASDAQ",
     "cik": 815556,
     "sharesHeld": "106",
-    "circulatingSupply": "100.56512584233727767",
+    "circulatingSupply": "100.56512584233728767",
     "price": 51.44,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0073643597593873
@@ -15660,10 +15618,10 @@
     "exchange": "NASDAQ",
     "cik": 72903,
     "sharesHeld": "74",
-    "circulatingSupply": "66.156383567450736458",
+    "circulatingSupply": "66.498422461545313552",
     "price": 79.425,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.00559263754
+    "multiplier": 1.0107917094225063
   },
   {
     "name": "United Airlines",
@@ -15688,7 +15646,7 @@
     "exchange": "NASDAQ",
     "cik": 878927,
     "sharesHeld": "33",
-    "circulatingSupply": "26.722124432762787355",
+    "circulatingSupply": "26.722124432762787973",
     "price": 176,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0021959365249096
@@ -16262,7 +16220,7 @@
     "exchange": "NYSE",
     "cik": 1510295,
     "sharesHeld": "46",
-    "circulatingSupply": "11.992117164393357197",
+    "circulatingSupply": "11.942117164393357197",
     "price": 363.46,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0038615532892992
@@ -16332,7 +16290,7 @@
     "exchange": "NYSE",
     "cik": 1133421,
     "sharesHeld": "31",
-    "circulatingSupply": "10.063008069165151388",
+    "circulatingSupply": "10.063008069165152298",
     "price": 570,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0062583382304782
@@ -16429,7 +16387,7 @@
     "industry": "Electronic Components",
     "exchange": "NYSE",
     "cik": 820318,
-    "sharesHeld": "3852",
+    "sharesHeld": "3848",
     "circulatingSupply": "3843.6150581869070525",
     "price": 246.01,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
@@ -16584,7 +16542,7 @@
     "exchange": "NYSE",
     "cik": 1645590,
     "sharesHeld": "2695",
-    "circulatingSupply": "2691.1058629662590222",
+    "circulatingSupply": "2691.1058629662590213",
     "price": 48.325,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0042865740875397
@@ -16612,7 +16570,7 @@
     "exchange": "NYSE",
     "cik": 1035002,
     "sharesHeld": "28",
-    "circulatingSupply": "12.259510759249029756",
+    "circulatingSupply": "12.194510759249029757",
     "price": 361.05,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0052517755782693
@@ -16723,8 +16681,8 @@
     "industry": "Exchanges",
     "exchange": "NYSE",
     "cik": 1571949,
-    "sharesHeld": "376",
-    "circulatingSupply": "372.0089204764667458",
+    "sharesHeld": "371",
+    "circulatingSupply": "369.3408425905547458",
     "price": 179.25,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0043991902577596
@@ -16850,7 +16808,7 @@
     "exchange": "NASDAQ",
     "cik": 883241,
     "sharesHeld": "31",
-    "circulatingSupply": "15.223695516746398195",
+    "circulatingSupply": "15.123695516747398195",
     "price": 424,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -17087,8 +17045,8 @@
     "industry": "Business Process Automation",
     "exchange": "NYSE",
     "cik": 1373715,
-    "sharesHeld": "3149",
-    "circulatingSupply": "3143.1446868708580755",
+    "sharesHeld": "3261",
+    "circulatingSupply": "3254.774521142842659",
     "price": 79.305,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -17256,10 +17214,10 @@
     "exchange": "NYSE",
     "cik": 764180,
     "sharesHeld": "121",
-    "circulatingSupply": "93.322090203475443476",
+    "circulatingSupply": "94.258686226287059127",
     "price": 76.735,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.011004107067
+    "multiplier": 1.0211507124812227
   },
   {
     "name": "CVS Health",
@@ -17493,8 +17451,8 @@
     "industry": "Semiconductor Design",
     "exchange": "NASDAQ",
     "cik": 804328,
-    "sharesHeld": "4505",
-    "circulatingSupply": "4497.1347204331628768",
+    "sharesHeld": "4506",
+    "circulatingSupply": "4497.3750536168412041",
     "price": 160.245,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.007669320115976
@@ -17521,8 +17479,8 @@
     "industry": "Money Center Banks",
     "exchange": "NYSE",
     "cik": 895421,
-    "sharesHeld": "862",
-    "circulatingSupply": "153.1787280144277268",
+    "sharesHeld": "868",
+    "circulatingSupply": "157.05072174211886349",
     "price": 168.005,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0080853171020434
@@ -17550,7 +17508,7 @@
     "exchange": "NASDAQ",
     "cik": 97476,
     "sharesHeld": "221",
-    "circulatingSupply": "197.08539887367810559",
+    "circulatingSupply": "196.88539887367810558",
     "price": 290.18,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0069779278802087
@@ -17578,10 +17536,10 @@
     "exchange": "NYSE",
     "cik": 40545,
     "sharesHeld": "170",
-    "circulatingSupply": "142.0593216453149856",
+    "circulatingSupply": "142.18910481990439784",
     "price": 348.41,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.001062798811
+    "multiplier": 1.0019773541283725
   },
   {
     "name": "Analog Devices",
@@ -17620,7 +17578,7 @@
     "exchange": "NYSE",
     "cik": 18230,
     "sharesHeld": "343",
-    "circulatingSupply": "310.37617331684384619",
+    "circulatingSupply": "310.3761733168438467",
     "price": 569.49,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0029591754892526
@@ -17633,8 +17591,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 2081119,
-    "sharesHeld": "18637",
-    "circulatingSupply": "18614.978187917012132",
+    "sharesHeld": "18639",
+    "circulatingSupply": "18616.662683947012132",
     "price": 24.2,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1
@@ -17647,8 +17605,8 @@
     "industry": "Space",
     "exchange": "NASDAQ",
     "cik": 1181412,
-    "sharesHeld": "561254",
-    "circulatingSupply": "560570.07849905292633",
+    "sharesHeld": "561527",
+    "circulatingSupply": "560732.12235477557582",
     "price": 152.925,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -17675,7 +17633,7 @@
     "industry": "Alternative Asset Managers",
     "exchange": "NYSE",
     "cik": 1956439,
-    "sharesHeld": "9083.3",
+    "sharesHeld": "9083",
     "circulatingSupply": "9067.2303973924312777",
     "price": 1.135,
     "priceUpdatedAt": "2026-10-28T12:58:54+00:00",
@@ -17689,8 +17647,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 930667,
-    "sharesHeld": "30744",
-    "circulatingSupply": "30730.711233785047843",
+    "sharesHeld": "30350",
+    "circulatingSupply": "30336.023842061203328",
     "price": 126.115,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.102438778231878
@@ -17717,11 +17675,11 @@
     "industry": "Asset Management",
     "exchange": "NASDAQ",
     "cik": 1920406,
-    "sharesHeld": "3315",
-    "circulatingSupply": "3290.8508182539341906",
+    "sharesHeld": "3308",
+    "circulatingSupply": "3286.7404894626532092",
     "price": 75.05,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
-    "multiplier": 1.0874833315790633
+    "multiplier": 1.0888256360438109
   },
   {
     "name": "iShares Semiconductor",
@@ -17731,7 +17689,7 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1100663,
-    "sharesHeld": "2157",
+    "sharesHeld": "2155",
     "circulatingSupply": "2152.4270409770447175",
     "price": 139.454,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
@@ -17787,8 +17745,8 @@
     "industry": null,
     "exchange": "BATS",
     "cik": 1884021,
-    "sharesHeld": "19912",
-    "circulatingSupply": "19903.404588155073653",
+    "sharesHeld": "20593",
+    "circulatingSupply": "20581.52957388186354",
     "price": 5.6575,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0071883974734324
@@ -17801,8 +17759,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 36405,
-    "sharesHeld": "1617",
-    "circulatingSupply": "1613.9040294758611725",
+    "sharesHeld": "1616",
+    "circulatingSupply": "1613.9300891873611206",
     "price": 671.329,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.005972679088571
@@ -17815,8 +17773,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1137360,
-    "sharesHeld": "400",
-    "circulatingSupply": "398.53853204958979352",
+    "sharesHeld": "361",
+    "circulatingSupply": "359.55446304363353407",
     "price": 83.975,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0001569581207734
@@ -17829,8 +17787,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1137360,
-    "sharesHeld": "3789",
-    "circulatingSupply": "3788.1698098848785397",
+    "sharesHeld": "3788",
+    "circulatingSupply": "3786.9198098848785397",
     "price": 76.45,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0073360581289736
@@ -17844,7 +17802,7 @@
     "exchange": "ARCA",
     "cik": 1168164,
     "sharesHeld": "1227",
-    "circulatingSupply": "1144.7986511326782031",
+    "circulatingSupply": "1144.7986511326782026",
     "price": 63.18,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0156633048551633
@@ -17858,7 +17816,7 @@
     "exchange": "ARCA",
     "cik": 1500604,
     "sharesHeld": "350102",
-    "circulatingSupply": "350101.47101675514775",
+    "circulatingSupply": "350101.47101675514774",
     "price": 50.425,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0229355898256338
@@ -17878,20 +17836,6 @@
     "multiplier": 1.0170259581119652
   },
   {
-    "name": "Franklin U.S. Mid Cap Multi-Factor",
-    "symbol": "FLQMx",
-    "listingCountry": "US",
-    "sector": "ETF",
-    "industry": null,
-    "exchange": "BATS",
-    "cik": 1655589,
-    "sharesHeld": "2066",
-    "circulatingSupply": "1971.1585768613526664",
-    "price": null,
-    "priceUpdatedAt": null,
-    "multiplier": 1.0098002433245352
-  },
-  {
     "name": "Franklin U.S. Equity Index",
     "symbol": "USPXx",
     "listingCountry": "US",
@@ -17900,7 +17844,7 @@
     "exchange": "ARCA",
     "cik": 1655589,
     "sharesHeld": "109",
-    "circulatingSupply": "107.66931015167939268",
+    "circulatingSupply": "107.66931015167939267",
     "price": 60.37,
     "priceUpdatedAt": "2026-12-16T16:43:39+00:00",
     "multiplier": 1.004847455295156
@@ -17959,7 +17903,7 @@
     "circulatingSupply": "179.62108409586134986",
     "price": 55.64,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
-    "multiplier": 1.0312042129110628
+    "multiplier": 1.0391574362771134
   },
   {
     "name": "Fidelity AAA CLO",
@@ -17983,8 +17927,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1424958,
-    "sharesHeld": "359365",
-    "circulatingSupply": "345917.36826935358531",
+    "sharesHeld": "382970",
+    "circulatingSupply": "382524.44489047593676",
     "price": 43.538,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1.000442230533832
@@ -17997,8 +17941,8 @@
     "industry": "AI Platforms",
     "exchange": "AMEX",
     "cik": 1973062,
-    "sharesHeld": "320026",
-    "circulatingSupply": "319428.96710208227775",
+    "sharesHeld": "322953",
+    "circulatingSupply": "322590.02694857227775",
     "price": 0.51005,
     "priceUpdatedAt": "2026-12-18T16:43:48+00:00",
     "multiplier": 1
@@ -18039,8 +17983,8 @@
     "industry": "Crypto Mining",
     "exchange": "NASDAQ",
     "cik": 1878848,
-    "sharesHeld": "112063",
-    "circulatingSupply": "111934.80434491806907",
+    "sharesHeld": "121632",
+    "circulatingSupply": "121474.44047146436339",
     "price": 12.395,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18109,8 +18053,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1064642,
-    "sharesHeld": "1467",
-    "circulatingSupply": "1465.4306379533067499",
+    "sharesHeld": "1469",
+    "circulatingSupply": "1467.0893119881439089",
     "price": 162.17,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0105001884488123
@@ -18138,7 +18082,7 @@
     "exchange": "BATS",
     "cik": 1100663,
     "sharesHeld": "1927",
-    "circulatingSupply": "1924.5988276593218882",
+    "circulatingSupply": "1924.5984489570665981",
     "price": 74.56,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 3.0043812398806953
@@ -18152,7 +18096,7 @@
     "exchange": "NASDAQ",
     "cik": 736054,
     "sharesHeld": "2765",
-    "circulatingSupply": "2761.746965652049683",
+    "circulatingSupply": "2761.7469656520496831",
     "price": 77.595,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.016810934720936
@@ -18165,8 +18109,8 @@
     "industry": null,
     "exchange": "NYSE",
     "cik": 1100663,
-    "sharesHeld": "99178",
-    "circulatingSupply": "99176.590911584065176",
+    "sharesHeld": "99180",
+    "circulatingSupply": "99177.604093331785035",
     "price": 100.32,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0216659532734376
@@ -18193,8 +18137,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1137360,
-    "sharesHeld": "4120",
-    "circulatingSupply": "4115.8522912261612017",
+    "sharesHeld": "4124",
+    "circulatingSupply": "4119.2498281530090626",
     "price": 440.67,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0018472408151122
@@ -18221,8 +18165,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1064641,
-    "sharesHeld": "8557",
-    "circulatingSupply": "8554.7751598370585146",
+    "sharesHeld": "8589",
+    "circulatingSupply": "8586.7516559875865044",
     "price": 60.94,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0138530806079404
@@ -18235,8 +18179,8 @@
     "industry": null,
     "exchange": "NYSE",
     "cik": 1867090,
-    "sharesHeld": "17333",
-    "circulatingSupply": "17307.118256290822201",
+    "sharesHeld": "17304",
+    "circulatingSupply": "17285.751483570822201",
     "price": 18,
     "priceUpdatedAt": "2026-12-21T07:05:30+00:00",
     "multiplier": 1
@@ -18249,8 +18193,8 @@
     "industry": "Server and Storage Hardware",
     "exchange": "NASDAQ",
     "cik": 2023554,
-    "sharesHeld": "238729",
-    "circulatingSupply": "238475.80148598525828",
+    "sharesHeld": "238737",
+    "circulatingSupply": "238480.33956174096844",
     "price": 86.015,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 8
@@ -18263,8 +18207,8 @@
     "industry": "Electronic Components",
     "exchange": "NASDAQ",
     "cik": 1633978,
-    "sharesHeld": "5552",
-    "circulatingSupply": "5541.1052860835688735",
+    "sharesHeld": "5539",
+    "circulatingSupply": "5532.8732570835688736",
     "price": 626.05,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18291,8 +18235,8 @@
     "industry": "Data Centers",
     "exchange": "NASDAQ",
     "cik": 1144879,
-    "sharesHeld": "21092",
-    "circulatingSupply": "21058.268917995624124",
+    "sharesHeld": "20666",
+    "circulatingSupply": "20631.454746995624124",
     "price": 10.68,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18319,8 +18263,8 @@
     "industry": "Test and Measurement",
     "exchange": "NASDAQ",
     "cik": 97210,
-    "sharesHeld": "1137",
-    "circulatingSupply": "1134.878181747723898",
+    "sharesHeld": "1139",
+    "circulatingSupply": "1136.6672430241366799",
     "price": 222.385,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0009777334298495
@@ -18389,8 +18333,8 @@
     "industry": "Server and Storage Hardware",
     "exchange": "NASDAQ",
     "cik": 1375365,
-    "sharesHeld": "31362",
-    "circulatingSupply": "31323.180489789896582",
+    "sharesHeld": "31286",
+    "circulatingSupply": "31244.465246540764582",
     "price": 25.835,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18403,8 +18347,8 @@
     "industry": "Server and Storage Hardware",
     "exchange": "NYSE",
     "cik": 1571996,
-    "sharesHeld": "4342",
-    "circulatingSupply": "4337.2520022246537625",
+    "sharesHeld": "4331",
+    "circulatingSupply": "4324.8096140414744885",
     "price": 343.9,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0042880367478784
@@ -18417,8 +18361,8 @@
     "industry": "Electrical Equipment",
     "exchange": "NYSE",
     "cik": 1674101,
-    "sharesHeld": "2747",
-    "circulatingSupply": "2743.9105706092158785",
+    "sharesHeld": "2754",
+    "circulatingSupply": "2748.5843644377264455",
     "price": 180.535,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.000690425172394
@@ -18432,7 +18376,7 @@
     "exchange": "NASDAQ",
     "cik": 6951,
     "sharesHeld": "1387",
-    "circulatingSupply": "1383.4314090731707015",
+    "circulatingSupply": "1384.6160686586062801",
     "price": 296.165,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0026723184259154
@@ -18446,7 +18390,7 @@
     "exchange": "NASDAQ",
     "cik": 707549,
     "sharesHeld": "2563",
-    "circulatingSupply": "2559.7319933925241203",
+    "circulatingSupply": "2559.5319933925241203",
     "price": 177.7925,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0023525639328115
@@ -18459,8 +18403,8 @@
     "industry": "Server and Storage Hardware",
     "exchange": "NYSE",
     "cik": 1596532,
-    "sharesHeld": "696",
-    "circulatingSupply": "694.23587416058168139",
+    "sharesHeld": "698",
+    "circulatingSupply": "696.37399460058168139",
     "price": 225.07,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18473,8 +18417,8 @@
     "industry": "Rare Earths",
     "exchange": "NASDAQ",
     "cik": 1970622,
-    "sharesHeld": "133736",
-    "circulatingSupply": "133494.67747886433552",
+    "sharesHeld": "155511",
+    "circulatingSupply": "155248.91709094015321",
     "price": 5.995,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18501,8 +18445,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1460235,
-    "sharesHeld": "19362",
-    "circulatingSupply": "19333.387412012819379",
+    "sharesHeld": "19366",
+    "circulatingSupply": "19337.005912512819378",
     "price": 12.045,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 10
@@ -18516,7 +18460,7 @@
     "exchange": "ARCA",
     "cik": 1459862,
     "sharesHeld": "10510",
-    "circulatingSupply": "10490.979711719994564",
+    "circulatingSupply": "10490.979711719994563",
     "price": 16.57,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 5
@@ -18530,7 +18474,7 @@
     "exchange": "ARCA",
     "cik": 1432353,
     "sharesHeld": "5089",
-    "circulatingSupply": "5079.4174650915963573",
+    "circulatingSupply": "5079.4174650915963572",
     "price": 60.685,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.002370480441
@@ -18557,8 +18501,8 @@
     "industry": "Blockchain Infrastructure",
     "exchange": "NYSE",
     "cik": 1740604,
-    "sharesHeld": "8801",
-    "circulatingSupply": "8787.3167376414811446",
+    "sharesHeld": "9103",
+    "circulatingSupply": "9086.3938346514811446",
     "price": 3.635,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18571,8 +18515,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 1330568,
-    "sharesHeld": "46801",
-    "circulatingSupply": "46731.241954451549418",
+    "sharesHeld": "46693",
+    "circulatingSupply": "46643.077869951395243",
     "price": 37.297,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18599,11 +18543,11 @@
     "industry": "Analytics and BI",
     "exchange": "NASDAQ",
     "cik": 1050446,
-    "sharesHeld": "991370",
-    "circulatingSupply": "991193.47560593177962",
+    "sharesHeld": "955994",
+    "circulatingSupply": "955838.22969722846822",
     "price": 97.95,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.1173887411205219
+    "multiplier": 1.1190904191068152
   },
   {
     "name": "Vanguard Total World",
@@ -18613,8 +18557,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 857489,
-    "sharesHeld": "4081",
-    "circulatingSupply": "4076.0093368004876632",
+    "sharesHeld": "4085",
+    "circulatingSupply": "4077.0659751843117119",
     "price": 149,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0171314019796784
@@ -18628,7 +18572,7 @@
     "exchange": "ARCA",
     "cik": 1454889,
     "sharesHeld": "8347",
-    "circulatingSupply": "8344.9067640879150824",
+    "circulatingSupply": "8344.9067640777380524",
     "price": 25.415,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0177033781734552
@@ -18726,7 +18670,7 @@
     "exchange": "NASDAQ",
     "cik": 1283699,
     "sharesHeld": "827",
-    "circulatingSupply": "825.32097750521196114",
+    "circulatingSupply": "825.32097750521196115",
     "price": 167.25,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0127432583424092
@@ -18810,7 +18754,7 @@
     "exchange": "NYSE",
     "cik": 1706946,
     "sharesHeld": "174483",
-    "circulatingSupply": "174199.41554448244425",
+    "circulatingSupply": "174199.39554448244425",
     "price": 1.14,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18837,11 +18781,11 @@
     "industry": "Semiconductor Manufacturing",
     "exchange": "NASDAQ",
     "cik": 723125,
-    "sharesHeld": "32431",
-    "circulatingSupply": "32366.356160125899212",
+    "sharesHeld": "32413",
+    "circulatingSupply": "32380.699689775627306",
     "price": 769.55,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.0005117992960542
+    "multiplier": 1.0006499933514947
   },
   {
     "name": "Roblox",
@@ -18866,7 +18810,7 @@
     "exchange": "NASDAQ",
     "cik": 1327567,
     "sharesHeld": "377",
-    "circulatingSupply": "375.60596000860941049",
+    "circulatingSupply": "375.60596000860941048",
     "price": 498.35,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18908,7 +18852,7 @@
     "exchange": "NASDAQ",
     "cik": 1397187,
     "sharesHeld": "40",
-    "circulatingSupply": "34.912779334102369438",
+    "circulatingSupply": "34.035779334102369438",
     "price": 92.165,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18921,8 +18865,8 @@
     "industry": "Semiconductor Equipment",
     "exchange": "NASDAQ",
     "cik": 937966,
-    "sharesHeld": "931",
-    "circulatingSupply": "929.29045934259373714",
+    "sharesHeld": "935",
+    "circulatingSupply": "933.03795020724945057",
     "price": 1344.4595,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0039956656667728
@@ -18935,8 +18879,8 @@
     "industry": "Semiconductor Design",
     "exchange": "NASDAQ",
     "cik": 2488,
-    "sharesHeld": "13962",
-    "circulatingSupply": "13942.063362534062523",
+    "sharesHeld": "13907",
+    "circulatingSupply": "13883.088790117491132",
     "price": 470.175,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -18949,8 +18893,8 @@
     "industry": "Semiconductor Manufacturing",
     "exchange": "NYSE",
     "cik": 1046179,
-    "sharesHeld": "15428",
-    "circulatingSupply": "15406.125214453919402",
+    "sharesHeld": "15449",
+    "circulatingSupply": "15422.558090381591071",
     "price": 340.165,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0086572016696305
@@ -18991,8 +18935,8 @@
     "industry": "Satellite Communications",
     "exchange": "NASDAQ",
     "cik": 1780312,
-    "sharesHeld": "24543",
-    "circulatingSupply": "24502.06488510332689",
+    "sharesHeld": "24725",
+    "circulatingSupply": "24680.768214733850891",
     "price": 30.1425,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19048,7 +18992,7 @@
     "exchange": "NASDAQ",
     "cik": 1633917,
     "sharesHeld": "4030",
-    "circulatingSupply": "4024.0792091856044971",
+    "circulatingSupply": "4024.0792091856044972",
     "price": 55.585,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0057242263540087
@@ -19090,7 +19034,7 @@
     "exchange": "NASDAQ",
     "cik": 1981535,
     "sharesHeld": "27797",
-    "circulatingSupply": "27764.017455269277643",
+    "circulatingSupply": "27764.008983979277643",
     "price": 4.47,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19104,7 +19048,7 @@
     "exchange": "NYSE",
     "cik": 1543151,
     "sharesHeld": "3995",
-    "circulatingSupply": "3987.0977444769864679",
+    "circulatingSupply": "3987.097744476986468",
     "price": 61.4,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19160,7 +19104,7 @@
     "exchange": "NASDAQ",
     "cik": 1167419,
     "sharesHeld": "6453",
-    "circulatingSupply": "6444.1684473704061018",
+    "circulatingSupply": "6444.1660246804061019",
     "price": 17.1825,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19173,8 +19117,8 @@
     "industry": "Crypto Mining",
     "exchange": "NASDAQ",
     "cik": 1507605,
-    "sharesHeld": "262146",
-    "circulatingSupply": "261793.13407214259125",
+    "sharesHeld": "268317",
+    "circulatingSupply": "267962.31042953267564",
     "price": 4.595,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19187,8 +19131,8 @@
     "industry": "Nuclear Power",
     "exchange": "NYSE",
     "cik": 1849056,
-    "sharesHeld": "10543",
-    "circulatingSupply": "10531.289079383005244",
+    "sharesHeld": "11630",
+    "circulatingSupply": "11616.872905857870908",
     "price": 20.425,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19229,8 +19173,8 @@
     "industry": "Toys",
     "exchange": "NASDAQ",
     "cik": 1956744,
-    "sharesHeld": "97",
-    "circulatingSupply": "85.734151334373574247",
+    "sharesHeld": "7000092",
+    "circulatingSupply": "7000085.7341513343737",
     "price": 1.72,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19243,8 +19187,8 @@
     "industry": "Blockchain Infrastructure",
     "exchange": "NASDAQ",
     "cik": 1566610,
-    "sharesHeld": "98252",
-    "circulatingSupply": "98070.668496982505397",
+    "sharesHeld": "98270",
+    "circulatingSupply": "98086.04817222573811",
     "price": 1.93,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19257,8 +19201,8 @@
     "industry": "Crypto Mining",
     "exchange": "NYSE",
     "cik": 1829311,
-    "sharesHeld": "265494",
-    "circulatingSupply": "265107.73919946436582",
+    "sharesHeld": "265703",
+    "circulatingSupply": "265285.95787731769715",
     "price": 12.858,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.000591216216
@@ -19271,8 +19215,8 @@
     "industry": "Analytics and BI",
     "exchange": "NASDAQ",
     "cik": 1050446,
-    "sharesHeld": "1581396",
-    "circulatingSupply": "1579387.8875866840251",
+    "sharesHeld": "1590965",
+    "circulatingSupply": "1588905.8827227365541",
     "price": 62.27,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19285,8 +19229,8 @@
     "industry": "Real Estate Operators",
     "exchange": "NASDAQ",
     "cik": 1801169,
-    "sharesHeld": "65788",
-    "circulatingSupply": "65640.346185611833458",
+    "sharesHeld": "65645",
+    "circulatingSupply": "65495.894434820706458",
     "price": 1.125,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.02081561906
@@ -19299,8 +19243,8 @@
     "industry": "Real Estate Software",
     "exchange": "NASDAQ",
     "cik": 1805526,
-    "sharesHeld": "232713",
-    "circulatingSupply": "232310.45540234278791",
+    "sharesHeld": "233038",
+    "circulatingSupply": "232607.98746819578681",
     "price": 2.03,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.01472895118
@@ -19313,8 +19257,8 @@
     "industry": "Crypto Exchanges",
     "exchange": "NYSE",
     "cik": 1876042,
-    "sharesHeld": "2243306",
-    "circulatingSupply": "2241705.9693988807094",
+    "sharesHeld": "2232431",
+    "circulatingSupply": "2230816.8332980085023",
     "price": 46.92,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19327,8 +19271,8 @@
     "industry": "Crypto Exchanges",
     "exchange": "NASDAQ",
     "cik": 1697818,
-    "sharesHeld": "216168",
-    "circulatingSupply": "215923.02023720964679",
+    "sharesHeld": "216170",
+    "circulatingSupply": "215923.18101742232484",
     "price": 0.62065,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19341,8 +19285,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1174610,
-    "sharesHeld": "148930",
-    "circulatingSupply": "148928.56842293690488",
+    "sharesHeld": "149776",
+    "circulatingSupply": "149714.40915742252982",
     "price": 51.9605,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 2.016955251717544
@@ -19355,8 +19299,8 @@
     "industry": "Asset Management",
     "exchange": "ARCA",
     "cik": 1222333,
-    "sharesHeld": "28840.99",
-    "circulatingSupply": "28783.137771752148875",
+    "sharesHeld": "28606.99",
+    "circulatingSupply": "28560.812807724455129",
     "price": 329.75,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19383,8 +19327,8 @@
     "industry": null,
     "exchange": "NASDAQ",
     "cik": 1067839,
-    "sharesHeld": "119053",
-    "circulatingSupply": "118985.01152905836916",
+    "sharesHeld": "118490",
+    "circulatingSupply": "118371.65703865502001",
     "price": 669.6045,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.004680009583203
@@ -19397,8 +19341,8 @@
     "industry": null,
     "exchange": "ARCA",
     "cik": 884394,
-    "sharesHeld": "118839",
-    "circulatingSupply": "117980.48472873148717",
+    "sharesHeld": "118451.99856414",
+    "circulatingSupply": "118199.37290433706708",
     "price": 730.1495,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0097654634480615
@@ -19411,8 +19355,8 @@
     "industry": "Blockchain Infrastructure",
     "exchange": "NASDAQ",
     "cik": 1679788,
-    "sharesHeld": "119010",
-    "circulatingSupply": "118783.83381476927371",
+    "sharesHeld": "118727",
+    "circulatingSupply": "118497.3754340111443",
     "price": 98.4,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19425,8 +19369,8 @@
     "industry": "Specialty Retail",
     "exchange": "NYSE",
     "cik": 1326380,
-    "sharesHeld": "84848",
-    "circulatingSupply": "84710.973127337071596",
+    "sharesHeld": "84531",
+    "circulatingSupply": "84376.231217878772018",
     "price": 20.585,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.005309167384
@@ -19453,8 +19397,8 @@
     "industry": "Cybersecurity Software",
     "exchange": "NASDAQ",
     "cik": 1535527,
-    "sharesHeld": "3609",
-    "circulatingSupply": "3604.7555594407623149",
+    "sharesHeld": "3525",
+    "circulatingSupply": "3519.8237510407623149",
     "price": 255.07,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 4
@@ -19467,8 +19411,8 @@
     "industry": "Retail Brokerage",
     "exchange": "NASDAQ",
     "cik": 1783879,
-    "sharesHeld": "110154",
-    "circulatingSupply": "110011.82677185488445",
+    "sharesHeld": "109248",
+    "circulatingSupply": "109092.39961481431706",
     "price": 76.59,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19481,8 +19425,8 @@
     "industry": "Semiconductor Design",
     "exchange": "NASDAQ",
     "cik": 1835632,
-    "sharesHeld": "37303",
-    "circulatingSupply": "37232.430128372991137",
+    "sharesHeld": "37212",
+    "circulatingSupply": "37138.003194667249872",
     "price": 159.51,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0018182119698402
@@ -19509,8 +19453,8 @@
     "industry": "Analytics and BI",
     "exchange": "NASDAQ",
     "cik": 1321655,
-    "sharesHeld": "15309",
-    "circulatingSupply": "15278.073260728165066",
+    "sharesHeld": "15295",
+    "circulatingSupply": "15275.306961960855396",
     "price": 204.725,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19537,8 +19481,8 @@
     "industry": "Semiconductor Manufacturing",
     "exchange": "NASDAQ",
     "cik": 50863,
-    "sharesHeld": "431800",
-    "circulatingSupply": "431277.66420616279429",
+    "sharesHeld": "431211",
+    "circulatingSupply": "430684.87231647228189",
     "price": 56.3595,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -19551,11 +19495,11 @@
     "industry": "Tobacco",
     "exchange": "NYSE",
     "cik": 1413329,
-    "sharesHeld": "679",
-    "circulatingSupply": "677.15505371469650668",
+    "sharesHeld": "683",
+    "circulatingSupply": "681.3882603487633185",
     "price": 182.925,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.0384558155483776
+    "multiplier": 1.0447813200533556
   },
   {
     "name": "Honeywell",
@@ -19566,24 +19510,10 @@
     "exchange": "NASDAQ",
     "cik": 773840,
     "sharesHeld": "401",
-    "circulatingSupply": "399.12357920938086014",
+    "circulatingSupply": "399.12345568658447514",
     "price": 224.205,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0033530694897859
-  },
-  {
-    "name": "Medtronic",
-    "symbol": "MDTx",
-    "listingCountry": "US",
-    "sector": "Healthcare",
-    "industry": "Medical Devices",
-    "exchange": "NYSE",
-    "cik": 1613103,
-    "sharesHeld": "722",
-    "circulatingSupply": "720.51885901306041697",
-    "price": 92.75,
-    "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
-    "multiplier": 1.0417280367260442
   },
   {
     "name": "Comcast",
@@ -19593,8 +19523,8 @@
     "industry": "Broadband and Cable",
     "exchange": "NASDAQ",
     "cik": 1166691,
-    "sharesHeld": "7611",
-    "circulatingSupply": "7596.5583554796216145",
+    "sharesHeld": "7595",
+    "circulatingSupply": "7586.6133491828587945",
     "price": 27.005,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0993334524705851
@@ -19621,8 +19551,8 @@
     "industry": "Life Sciences Tools",
     "exchange": "NYSE",
     "cik": 313616,
-    "sharesHeld": "759",
-    "circulatingSupply": "756.36532549987971906",
+    "sharesHeld": "738",
+    "circulatingSupply": "735.45264466936222706",
     "price": 239.45,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.008243746651906
@@ -19635,8 +19565,8 @@
     "industry": "Quick-Service Restaurants",
     "exchange": "NYSE",
     "cik": 63908,
-    "sharesHeld": "5760",
-    "circulatingSupply": "5738.1674416289198611",
+    "sharesHeld": "5661",
+    "circulatingSupply": "5650.1825107332775371",
     "price": 284.875,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0261358586171303
@@ -19649,8 +19579,8 @@
     "industry": "Streaming",
     "exchange": "NASDAQ",
     "cik": 1065280,
-    "sharesHeld": "35015",
-    "circulatingSupply": "34978.652365674179801",
+    "sharesHeld": "35176",
+    "circulatingSupply": "35135.921864394229826",
     "price": 63.425,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 10
@@ -19664,7 +19594,7 @@
     "exchange": "NYSE",
     "cik": 1800,
     "sharesHeld": "1510",
-    "circulatingSupply": "1507.3230920416592111",
+    "circulatingSupply": "1507.5491415826026311",
     "price": 106.6925,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.021829407633889
@@ -19678,7 +19608,7 @@
     "exchange": "NYSE",
     "cik": 70858,
     "sharesHeld": "5423",
-    "circulatingSupply": "5414.8423113265510513",
+    "circulatingSupply": "5414.5438113265510513",
     "price": 46.795,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0227366460014375
@@ -19706,7 +19636,7 @@
     "exchange": "NYSE",
     "cik": 901832,
     "sharesHeld": "648",
-    "circulatingSupply": "646.49561606692642856",
+    "circulatingSupply": "646.35438969788516356",
     "price": 176.8625,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 0.5111362527152737
@@ -19734,7 +19664,7 @@
     "exchange": "NASDAQ",
     "cik": 1707925,
     "sharesHeld": "193",
-    "circulatingSupply": "191.83620967841997126",
+    "circulatingSupply": "191.8569444157185526",
     "price": 502.82,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0179768349148588
@@ -19747,8 +19677,8 @@
     "industry": "ERP Software",
     "exchange": "NYSE",
     "cik": 1341439,
-    "sharesHeld": "38470",
-    "circulatingSupply": "38426.09120592420132",
+    "sharesHeld": "38429",
+    "circulatingSupply": "38384.21385295719973",
     "price": 118.02,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0119221130831109
@@ -19761,8 +19691,8 @@
     "industry": "Pharmaceuticals",
     "exchange": "NYSE",
     "cik": 353278,
-    "sharesHeld": "12975",
-    "circulatingSupply": "12955.347120304314727",
+    "sharesHeld": "12752",
+    "circulatingSupply": "12731.105006253340682",
     "price": 39.065,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0370549907437874
@@ -19775,8 +19705,8 @@
     "industry": "Networking Equipment",
     "exchange": "NASDAQ",
     "cik": 858877,
-    "sharesHeld": "5865",
-    "circulatingSupply": "5857.2976096067922509",
+    "sharesHeld": "5876",
+    "circulatingSupply": "5866.3054112618942114",
     "price": 130.29,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.020838542807334
@@ -19790,7 +19720,7 @@
     "exchange": "NASDAQ",
     "cik": 104169,
     "sharesHeld": "1572",
-    "circulatingSupply": "1570.2228271634249982",
+    "circulatingSupply": "1569.9223609336933882",
     "price": 123.45,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0085847754777533
@@ -19803,8 +19733,8 @@
     "industry": "Non-Alcoholic Beverages",
     "exchange": "NYSE",
     "cik": 21344,
-    "sharesHeld": "12851",
-    "circulatingSupply": "12825.673860465822549",
+    "sharesHeld": "12953",
+    "circulatingSupply": "12925.086190291455596",
     "price": 93.57,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.026514364839541
@@ -19817,8 +19747,8 @@
     "industry": "Non-Alcoholic Beverages",
     "exchange": "NASDAQ",
     "cik": 77476,
-    "sharesHeld": "2292",
-    "circulatingSupply": "2287.0172979004573541",
+    "sharesHeld": "2285",
+    "circulatingSupply": "2280.110491132949734",
     "price": 139.735,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0420815399199914
@@ -19832,7 +19762,7 @@
     "exchange": "NYSE",
     "cik": 1551152,
     "sharesHeld": "1192",
-    "circulatingSupply": "1190.0285739762193183",
+    "circulatingSupply": "1190.1174818081957737",
     "price": 289.3,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.026094719722984
@@ -19860,7 +19790,7 @@
     "exchange": "NYSE",
     "cik": 78003,
     "sharesHeld": "12416",
-    "circulatingSupply": "12395.621036560836588",
+    "circulatingSupply": "12395.621036560836587",
     "price": 26.3725,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0643255521940918
@@ -19874,7 +19804,7 @@
     "exchange": "NYSE",
     "cik": 93410,
     "sharesHeld": "1898",
-    "circulatingSupply": "1895.1122602956287109",
+    "circulatingSupply": "1894.8713643647643499",
     "price": 206.7,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.03548961331079
@@ -19888,7 +19818,7 @@
     "exchange": "NYSE",
     "cik": 354950,
     "sharesHeld": "290",
-    "circulatingSupply": "183.06474630401928099",
+    "circulatingSupply": "183.064746304019281",
     "price": 332.71,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0279832096284762
@@ -19901,8 +19831,8 @@
     "industry": "Household Products",
     "exchange": "NYSE",
     "cik": 80424,
-    "sharesHeld": "1850",
-    "circulatingSupply": "1846.3719452500387554",
+    "sharesHeld": "1849",
+    "circulatingSupply": "1846.3033580366696854",
     "price": 174.63,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.026259536290693
@@ -19916,7 +19846,7 @@
     "exchange": "NYSE",
     "cik": 1141391,
     "sharesHeld": "236",
-    "circulatingSupply": "234.31689352938918789",
+    "circulatingSupply": "234.16875580938918789",
     "price": 672.815,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.005786932692688
@@ -19930,7 +19860,7 @@
     "exchange": "NYSE",
     "cik": 59478,
     "sharesHeld": "912",
-    "circulatingSupply": "910.69597808537483402",
+    "circulatingSupply": "910.0644131901699944",
     "price": 1327.75,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.006145990835917
@@ -19943,8 +19873,8 @@
     "industry": "Payment Networks",
     "exchange": "NYSE",
     "cik": 1403161,
-    "sharesHeld": "995",
-    "circulatingSupply": "992.0909001410579608",
+    "sharesHeld": "991",
+    "circulatingSupply": "989.3508370376081668",
     "price": 440.58,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0079712219843682
@@ -19958,7 +19888,7 @@
     "exchange": "NYSE",
     "cik": 19617,
     "sharesHeld": "1512",
-    "circulatingSupply": "1509.6335494935729367",
+    "circulatingSupply": "1509.4011663533271746",
     "price": 309.175,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0174407720681127
@@ -19971,8 +19901,8 @@
     "industry": "Pharmaceuticals",
     "exchange": "NYSE",
     "cik": 200406,
-    "sharesHeld": "2107",
-    "circulatingSupply": "2104.7470499609308245",
+    "sharesHeld": "2110",
+    "circulatingSupply": "2107.4148522782204643",
     "price": 255.545,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0231299904240583
@@ -19985,8 +19915,8 @@
     "industry": "Integrated Oil and Gas",
     "exchange": "NYSE",
     "cik": 2115436,
-    "sharesHeld": "3458",
-    "circulatingSupply": "3453.7379226151004641",
+    "sharesHeld": "3459",
+    "circulatingSupply": "3454.9935955434180741",
     "price": 157.292,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.022117105120925
@@ -20000,7 +19930,7 @@
     "exchange": "NYSE",
     "cik": 731766,
     "sharesHeld": "1587",
-    "circulatingSupply": "1584.242800073232573",
+    "circulatingSupply": "1584.025492413026238",
     "price": 345.935,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0319547078856
@@ -20013,8 +19943,8 @@
     "industry": "Property and Casualty Insurance",
     "exchange": "NYSE",
     "cik": 1067983,
-    "sharesHeld": "3785",
-    "circulatingSupply": "3777.4377559252635735",
+    "sharesHeld": "3607",
+    "circulatingSupply": "3601.9916234704269369",
     "price": 585.745,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -20027,8 +19957,8 @@
     "industry": "Auto Manufacturers",
     "exchange": "NASDAQ",
     "cik": 1318605,
-    "sharesHeld": "157274",
-    "circulatingSupply": "157110.59810122025078",
+    "sharesHeld": "156537",
+    "circulatingSupply": "156289.38309126731575",
     "price": 390.68,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -20041,8 +19971,8 @@
     "industry": "Semiconductor Design",
     "exchange": "NASDAQ",
     "cik": 1730168,
-    "sharesHeld": "16477",
-    "circulatingSupply": "16456.375487751903683",
+    "sharesHeld": "16221.22",
+    "circulatingSupply": "16196.654543968753481",
     "price": 386.44,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.007459098037806
@@ -20055,8 +19985,8 @@
     "industry": "Digital Advertising",
     "exchange": "NASDAQ",
     "cik": 1652044,
-    "sharesHeld": "231979",
-    "circulatingSupply": "231613.69322348923406",
+    "sharesHeld": "233807",
+    "circulatingSupply": "233383.34788797112211",
     "price": 291.2,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0029181453141018
@@ -20069,8 +19999,8 @@
     "industry": "Social Media",
     "exchange": "NASDAQ",
     "cik": 1326801,
-    "sharesHeld": "12762",
-    "circulatingSupply": "12742.44898828120386",
+    "sharesHeld": "12525",
+    "circulatingSupply": "12507.539248322025605",
     "price": 734.7835,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0033877378486384
@@ -20083,8 +20013,8 @@
     "industry": "Online Retail",
     "exchange": "NASDAQ",
     "cik": 1018724,
-    "sharesHeld": "37606",
-    "circulatingSupply": "37547.963660367636605",
+    "sharesHeld": "37723",
+    "circulatingSupply": "37657.531020497913617",
     "price": 274,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1
@@ -20097,8 +20027,8 @@
     "industry": "Cloud Platforms",
     "exchange": "NASDAQ",
     "cik": 789019,
-    "sharesHeld": "15214.57",
-    "circulatingSupply": "15195.248396425671007",
+    "sharesHeld": "15215",
+    "circulatingSupply": "15195.449329024939657",
     "price": 459.28,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0072609810787718
@@ -20111,8 +20041,8 @@
     "industry": "Semiconductor Design",
     "exchange": "NASDAQ",
     "cik": 1045810,
-    "sharesHeld": "1110571",
-    "circulatingSupply": "1109343.1900214910775",
+    "sharesHeld": "1112651",
+    "circulatingSupply": "1111579.0329984350466",
     "price": 135.7755,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0028200945446666
@@ -20125,8 +20055,8 @@
     "industry": "Smartphones and Wearables",
     "exchange": "NASDAQ",
     "cik": 320193,
-    "sharesHeld": "37641",
-    "circulatingSupply": "37582.819858033752062",
+    "sharesHeld": "37608",
+    "circulatingSupply": "37567.488750415210368",
     "price": 341.66,
     "priceUpdatedAt": "2026-12-23T13:06:36+00:00",
     "multiplier": 1.0038023030588032
