@@ -1,6 +1,6 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-25T17:37:17+00:00",
+  "fetchedAt": "2026-12-28T08:03:17+00:00",
   "universeCount": 50563,
   "count": 1170,
   "tickers": [
@@ -7422,6 +7422,18 @@
     },
     {
       "security_type": "Equity",
+      "ticker": "MDT",
+      "cik": 1613103,
+      "name": "Medtronic plc",
+      "name_short": "Medtronic",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "exchange": "NYSE",
+      "seriesid": null,
+      "contractid": null
+    },
+    {
+      "security_type": "Equity",
       "ticker": "MDU",
       "cik": 67716,
       "name": "Mdu Resources Group Inc",
@@ -13959,18 +13971,6 @@
       "exchange": null,
       "seriesid": "S000012319",
       "contractid": "C000033535"
-    },
-    {
-      "security_type": "ETF",
-      "ticker": "YLDE",
-      "cik": 1645194,
-      "name": "Legg Mason ETF Investment Trust",
-      "name_short": "Legg Mason ETF Investment Trust",
-      "sector": null,
-      "industry": null,
-      "exchange": null,
-      "seriesid": "S000057702",
-      "contractid": "C000186077"
     },
     {
       "security_type": "Fund",

@@ -6096,12 +6096,6 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
   },
   {
-    "name": "Franklin ClearBridge Enhanced Income",
-    "symbol": "YLDEx",
-    "cik": 1645194,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=1645194"
-  },
-  {
     "name": "Fidelity AAA CLO",
     "symbol": "FAAAx",
     "cik": 1562565,
@@ -6790,6 +6784,12 @@
     "symbol": "HONx",
     "cik": 773840,
     "url": "https://www.sec.gov/edgar/browse/?CIK=773840"
+  },
+  {
+    "name": "Medtronic",
+    "symbol": "MDTx",
+    "cik": 1613103,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1613103"
   },
   {
     "name": "Comcast",
