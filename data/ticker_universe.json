@@ -1,8 +1,8 @@
 {
   "source": "https://data.businessquant.com/universe",
-  "fetchedAt": "2026-12-30T13:46:18+00:00",
+  "fetchedAt": "2027-01-01T18:51:52+00:00",
   "universeCount": 50563,
-  "count": 1170,
+  "count": 1173,
   "tickers": [
     {
       "security_type": "Equity",
@@ -13422,6 +13422,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "FLQM",
+      "cik": 1655589,
+      "name": "Franklin Templeton ETF Trust",
+      "name_short": "Franklin Templeton ETF Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000057201",
+      "contractid": "C000181969"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "FSML",
       "cik": 1655589,
       "name": "Franklin Templeton ETF Trust",
@@ -13782,6 +13794,18 @@
     },
     {
       "security_type": "ETF",
+      "ticker": "TBLL",
+      "cik": 1378872,
+      "name": "Invesco Exchange-Traded Fund Trust II",
+      "name_short": "Invesco Exchange-Traded Fund Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000055054",
+      "contractid": "C000173134"
+    },
+    {
+      "security_type": "ETF",
       "ticker": "TMF",
       "cik": 1424958,
       "name": "Direxion Shares ETF Trust",
@@ -13971,6 +13995,18 @@
       "exchange": null,
       "seriesid": "S000012319",
       "contractid": "C000033535"
+    },
+    {
+      "security_type": "ETF",
+      "ticker": "YLDE",
+      "cik": 1645194,
+      "name": "Legg Mason ETF Investment Trust",
+      "name_short": "Legg Mason ETF Investment Trust",
+      "sector": null,
+      "industry": null,
+      "exchange": null,
+      "seriesid": "S000057702",
+      "contractid": "C000186077"
     },
     {
       "security_type": "Fund",

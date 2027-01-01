@@ -1236,16 +1236,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1032033"
   },
   {
-    "name": "Louisiana-Pacific",
-    "symbol": "LPXx",
-    "cik": 60519,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
-  },
-  {
     "name": "Gentex",
     "symbol": "GNTXx",
     "cik": 355811,
     "url": "https://www.sec.gov/edgar/browse/?CIK=355811"
+  },
+  {
+    "name": "Louisiana-Pacific",
+    "symbol": "LPXx",
+    "cik": 60519,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=60519"
   },
   {
     "name": "TFS Financial",
@@ -2232,16 +2232,16 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1722482"
   },
   {
-    "name": "Mohawk Industries",
-    "symbol": "MHKx",
-    "cik": 851968,
-    "url": "https://www.sec.gov/edgar/browse/?CIK=851968"
-  },
-  {
     "name": "Tetra Tech",
     "symbol": "TTEKx",
     "cik": 831641,
     "url": "https://www.sec.gov/edgar/browse/?CIK=831641"
+  },
+  {
+    "name": "Mohawk Industries",
+    "symbol": "MHKx",
+    "cik": 851968,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=851968"
   },
   {
     "name": "Viavi Solutions",
@@ -6072,6 +6072,12 @@
     "url": "https://www.sec.gov/edgar/browse/?CIK=1485894"
   },
   {
+    "name": "Franklin U.S. Mid Cap Multi-Factor",
+    "symbol": "FLQMx",
+    "cik": 1655589,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
+  },
+  {
     "name": "Franklin U.S. Equity Index",
     "symbol": "USPXx",
     "cik": 1655589,
@@ -6094,6 +6100,12 @@
     "symbol": "IQMx",
     "cik": 1655589,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1655589"
+  },
+  {
+    "name": "Franklin ClearBridge Enhanced Income",
+    "symbol": "YLDEx",
+    "cik": 1645194,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1645194"
   },
   {
     "name": "Fidelity AAA CLO",
@@ -6658,6 +6670,12 @@
     "symbol": "MSTRx",
     "cik": 1050446,
     "url": "https://www.sec.gov/edgar/browse/?CIK=1050446"
+  },
+  {
+    "name": "TBLL",
+    "symbol": "TBLLx",
+    "cik": 1378872,
+    "url": "https://www.sec.gov/edgar/browse/?CIK=1378872"
   },
   {
     "name": "OPEN",
